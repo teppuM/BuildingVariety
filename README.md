@@ -20,11 +20,11 @@ Each one is unlocked by the game's own research and costs about what the game's 
 |---|---|---|
 | Swamp Round Hut: a round plastered hut under a tall cone of sheets | Small House | 16 Building Materials, 4 Iron Plates |
 | Swamp Storehouse: a lockable store room high on stilts, with a hoist over its loading door | Small House | 20 Building Materials, 6 Iron Plates |
-| Swamp Platform, Round Timber: a big round deck on stilts with a railing and a plank stair | Small House | 50 Building Materials |
-| Swamp Walkway Stair: a plank stair up to a landing at the height of the game's high walkways | Small House | 30 Building Materials |
-| Swamp Walkway Junction, Straight: a landing where high walkways meet straight through | Small House | 30 Building Materials |
-| Swamp Covered Walkway: a high walkway under a low roof of sheets | Small House | 50 Building Materials, 2 Iron Plates |
-| Swamp Watch Post: a lookout deck on braced posts, with a parapet, a half roof and room for turrets | Makeshift Walls | 30 Building Materials |
+| Swamp Platform, Round Timber: a big round deck on stilts with a railing and a plank stair | Small House | 12 Building Materials |
+| Swamp Walkway Stair: a plank stair up to a landing at the height of the game's high walkways | Small House | 6 Building Materials |
+| Swamp Walkway Junction, Straight: a landing where high walkways meet straight through | Small House | 4 Building Materials |
+| Swamp Covered Walkway: a high walkway under a low roof of sheets | Small House | 5 Building Materials, 1 Iron Plate |
+| Swamp Watch Post: a lookout deck on braced posts, with a parapet, a half roof and room for turrets | Makeshift Walls | 12 Building Materials |
 | Swamp Duplex: two homes stacked on one platform, the upper one reached by its own stair outside | Medium Building Shells | 35 Building Materials, 10 Iron Plates |
 | Swamp Bunkhouse: a long bent bunkhouse under peaked roofs, with a porch inside the bend | Medium Building Shells | 30 Building Materials, 8 Iron Plates |
 | Swamp Bar: one big hall under a rounded sheet roof | Medium Building Shells | 40 Building Materials, 12 Iron Plates |
