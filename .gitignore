@@ -1,0 +1,9 @@
+# Only the readme, licence and art are published: never the scripts that make the mod.
+/*
+!/README.md
+!/LICENSE
+!/.gitignore
+!/art/
+bin/
+obj/
+__pycache__/
