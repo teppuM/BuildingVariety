@@ -8,6 +8,10 @@ A data mod for [MeitouClient](https://meitou.kenshi.wiki) that adds original bui
 
 Made for MeitouClient and tested on 0.23.3 (the nightly of 2026-11-26). The original Kenshi loads it too, but some rooms can't be walked into there, so it isn't supported in the original game.
 
+## Gallery
+
+Every building, released and in testing, is pictured in the [gallery](art/gallery/gallery.md).
+
 ## The buildings
 
 Each one is unlocked by the game's own research and costs about what the game's own buildings of its size cost.
