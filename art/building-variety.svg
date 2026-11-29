@@ -31,6 +31,7 @@
   <rect y="800" width="1024" height="224" fill="#150d09"/>
   <rect y="800" width="1024" height="5" fill="#2a1a12"/>
 
+  <g transform="translate(30 800) scale(0.8) translate(-62 -800)">
   <g fill="#1e130e">
     <!-- Round hut on stilts under a cone roof -->
     <g>
@@ -86,14 +87,80 @@
     <rect x="540" y="676" width="16" height="12"/><rect x="664" y="676" width="16" height="12"/>
     <rect x="776" y="590" width="18" height="8" opacity="0.8"/>
   </g>
+  </g>
+
+  <!-- Outpost citadel, the round outposts' set -->
+  <g fill="#1e130e">
+    <path d="M650,800 L650,738 Q762.0,728 874,738 L874,800 Q762.0,810 650,800 Z"/>
+    <polygon points="642,802 645,724 654,724 657,802"/>
+    <polygon points="682,802 685,724 694,724 697,802"/>
+    <polygon points="830,802 833,724 842,724 845,802"/>
+    <polygon points="870,802 873,724 882,724 885,802"/>
+    <rect x="658" y="714.9" width="3" height="20"/>
+    <rect x="684" y="711.9" width="3" height="20"/>
+    <rect x="710" y="709.7" width="3" height="20"/>
+    <rect x="736" y="708.4" width="3" height="20"/>
+    <rect x="762" y="708.0" width="3" height="20"/>
+    <rect x="788" y="708.4" width="3" height="20"/>
+    <rect x="814" y="709.7" width="3" height="20"/>
+    <rect x="840" y="711.9" width="3" height="20"/>
+    <rect x="866" y="714.9" width="3" height="20"/>
+    <path d="M654,718 Q762,700 870,718" fill="none" stroke="#1e130e" stroke-width="4"/>
+    <path d="M684,738 L684,640 Q762.0,632 840,640 L840,738 Q762.0,746 684,738 Z"/>
+    <rect x="676" y="628" width="10" height="110"/>
+    <rect x="722" y="632" width="10" height="104"/>
+    <rect x="792" y="632" width="10" height="104"/>
+    <rect x="838" y="628" width="10" height="110"/>
+    <rect x="692" y="620.8" width="3" height="18"/>
+    <rect x="712" y="618.5" width="3" height="18"/>
+    <rect x="732" y="616.9" width="3" height="18"/>
+    <rect x="752" y="616.1" width="3" height="18"/>
+    <rect x="772" y="616.1" width="3" height="18"/>
+    <rect x="792" y="616.9" width="3" height="18"/>
+    <rect x="812" y="618.5" width="3" height="18"/>
+    <rect x="832" y="620.8" width="3" height="18"/>
+    <path d="M688,624 Q762,610 836,624" fill="none" stroke="#1e130e" stroke-width="4"/>
+    <path d="M716,644 L716,610 Q762.0,604 808,610 L808,644 Q762.0,650 716,644 Z"/>
+    <path d="M736,612 L736,586 Q762.0,582 788,586 L788,612 Q762.0,616 736,612 Z"/>
+    <path d="M731,588 Q762,560 793,588 Z"/>
+    <rect x="759" y="538" width="6" height="34"/>
+    <polygon points="759,542 765,548 765,550 759,544"/>
+    <polygon points="759,550 765,556 765,558 759,552"/>
+    <polygon points="759,558 765,564 765,566 759,560"/>
+    <rect x="698" y="590" width="2" height="22"/>
+    <rect x="822" y="588" width="2" height="22"/>
+    <rect x="658" y="690" width="2" height="22"/>
+    <rect x="862" y="688" width="2" height="22"/>
+    <polygon points="736,802 736,772 764,772 806,802"/>
+  </g>
+  <path d="M650,762 Q762.0,774 874,762" fill="none" stroke="#4a2c1c" stroke-width="3"/>
+  <path d="M684,668 Q762.0,677 840,668" fill="none" stroke="#4a2c1c" stroke-width="3"/>
+  <path d="M684,706 Q762.0,715 840,706" fill="none" stroke="#4a2c1c" stroke-width="3"/>
+  <path d="M716,626 Q762.0,632 808,626" fill="none" stroke="#4a2c1c" stroke-width="2"/>
+  <g fill="#ffba5c">
+    <g filter="url(#glow)" opacity="0.7"><rect x="740" y="772" width="24" height="30"/></g>
+    <rect x="743" y="775" width="18" height="27"/>
+    <rect x="738" y="683.5" width="12" height="9"/>
+    <rect x="754" y="684.0" width="12" height="9"/>
+    <rect x="770" y="683.7" width="12" height="9"/>
+    <rect x="738" y="723.5" width="12" height="9"/>
+    <rect x="754" y="724.0" width="12" height="9"/>
+    <rect x="770" y="723.7" width="12" height="9"/>
+    <rect x="698" y="779.8" width="12" height="9"/>
+    <rect x="714" y="781.3" width="12" height="9"/>
+    <rect x="802" y="781.0" width="12" height="9"/>
+    <rect x="818" y="779.3" width="12" height="9"/>
+  </g>
 
   <!-- The next building: drafted, not yet built -->
-  <g fill="none" stroke="#e8ba5c" stroke-width="4" stroke-dasharray="12 9" stroke-linejoin="round">
+  <g transform="translate(948 800) scale(0.64) translate(-922 -800)">
+  <g fill="none" stroke="#e8ba5c" stroke-width="5" stroke-dasharray="12 9" stroke-linejoin="round">
     <polygon points="858,800 858,640 922,596 986,640 986,800"/>
     <line x1="884" y1="800" x2="884" y2="730"/><line x1="884" y1="730" x2="912" y2="730"/><line x1="912" y1="730" x2="912" y2="800"/>
   </g>
-  <g stroke="#e8ba5c" stroke-width="8" stroke-linecap="round">
+  <g stroke="#e8ba5c" stroke-width="9" stroke-linecap="round">
     <line x1="948" y1="676" x2="948" y2="712"/><line x1="930" y1="694" x2="966" y2="694"/>
+  </g>
   </g>
 
   <!-- Title -->

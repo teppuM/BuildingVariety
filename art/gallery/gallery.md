@@ -86,3 +86,15 @@ Tin-sheet roofs, plastered walls and plank decks high on stilts above the mud, i
 
 ![Swamp Partition, Short](swamp-partition-short.jpg)
 
+## Outposts
+
+Round concrete drums under domes of rusted steel, in the style of the game's own outposts, with cellars dug below the ground.
+
+### Outpost Tower
+
+![Outpost Tower](outpost-tower.jpg)
+
+### Outpost Citadel
+
+![Outpost Citadel](outpost-citadel.jpg)
+
