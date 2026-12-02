@@ -12,10 +12,10 @@ Tin-sheet roofs, plastered walls and plank decks high on stilts above the mud, i
 | Swamp Storehouse | A lockable store room high on stilts, with a hoist over its loading door | Small House | 20 Building Materials, 6 Iron Plates |
 | Swamp Duplex | Two homes stacked on one platform, the upper one reached by its own stair outside | Medium Building Shells | 35 Building Materials, 10 Iron Plates |
 | Swamp Bunkhouse | A long bent bunkhouse under peaked roofs, with a porch inside the bend | Medium Building Shells | 30 Building Materials, 8 Iron Plates |
-| Swamp Bar | One big hall under a rounded sheet roof | Medium Building Shells | 40 Building Materials, 12 Iron Plates |
-| Swamp Mansion | A two-level house with an inside stair and a covered deck over the front | Large Building Shells | 45 Building Materials, 15 Iron Plates |
-| Swamp Inn | The bar grown a level, a taproom below and an open floor for beds above | Large Building Shells | 55 Building Materials, 15 Iron Plates |
-| Swamp Barn | A long barn of boards and scrap sheets under a gable roof, with one wide open entrance that pack animals walk through | Medium Building Shells | 40 Building Materials, 10 Iron Plates |
+| Swamp Bar | One big hall under a rounded sheet roof | Medium Building Shells | 24 Building Materials, 6 Iron Plates |
+| Swamp Mansion | A two-level house with an inside stair and a covered deck over the front | Large Building Shells | 32 Building Materials, 8 Iron Plates |
+| Swamp Inn | The bar grown a level, a taproom below and an open floor for beds above | Large Building Shells | 40 Building Materials, 10 Iron Plates |
+| Swamp Barn | A long barn of boards and scrap sheets under a gable roof, with one wide open entrance that pack animals walk through | Medium Building Shells | 16 Building Materials, 4 Iron Plates |
 | Swamp Watch Post | A lookout deck on braced posts, with a parapet, a half roof and room for turrets | Makeshift Walls | 12 Building Materials |
 | Swamp Platform, Round Timber | A big round deck on stilts with a railing and a plank stair | Small House | 12 Building Materials |
 | Swamp Walkway Stair | A plank stair up to a landing at the height of the game's high walkways | Small House | 6 Building Materials |
@@ -46,19 +46,19 @@ Lumpy mounds of hardened resin with horns, webs and bark poles, grown from the g
 
 | Building | What it is | Research | Cost |
 |---|---|---|---|
-| Hive Drone Cell | A small one-room resin dwelling for a few drones, with an open arched doorway | Small House | 12 Building Materials |
-| Hive Twin Mound | Two resin mounds grown together, with a room in each and a low passage between | Medium Building Shells | 30 Building Materials |
-| Hive Storage Pods | A storehouse of five resin pods round a small chamber, each pod an alcove for storage | Small House | 26 Building Materials |
-| Hive Workshop Mound | An open workshop under a shading resin overhang, with a closed room behind it | Medium Building Shells | 30 Building Materials |
-| Hive Prince's Mound | A mound for a prince, crowned by a ring of short horns, with a raised dais inside facing the door | Medium Building Shells | 35 Building Materials |
-| Hive Communal Hall | A long, curved hall of five fused resin lobes round one great room, with five tunnel doorways | Large Building Shells | 40 Building Materials |
-| Hive Queen's Mound | The largest: a great mound for a queen, its tall horns over a throne alcove, with a wide elevated overlook loft inside | Large Building Shells | 50 Building Materials |
-| Hive Spire Lookout | A tall resin spire with two stacked domed rooms inside and a spiral ramp climbing to an open crater on top, notched for three turrets | Large Building Shells | 70 Building Materials |
+| Hive Drone Cell | A small one-room resin dwelling for a few drones, with an open arched doorway | Small House | 10 Building Materials |
+| Hive Twin Mound | Two resin mounds grown together, with a room in each and a low passage between | Medium Building Shells | 22 Building Materials |
+| Hive Storage Pods | A storehouse of five resin pods round a small chamber, each pod an alcove for storage | Small House | 16 Building Materials |
+| Hive Workshop Mound | An open workshop under a shading resin overhang, with a closed room behind it | Medium Building Shells | 18 Building Materials |
+| Hive Prince's Mound | A mound for a prince, crowned by a ring of short horns, with a raised dais inside facing the door | Medium Building Shells | 24 Building Materials |
+| Hive Communal Hall | A long, curved hall of five fused resin lobes round one great room, with five tunnel doorways | Large Building Shells | 32 Building Materials |
+| Hive Queen's Mound | The largest: a great mound for a queen, its tall horns over a throne alcove, with a wide elevated overlook loft inside | Large Building Shells | 40 Building Materials |
+| Hive Spire Lookout | A tall resin spire with two stacked domed rooms inside and a spiral ramp climbing to an open crater on top, notched for three turrets | Large Building Shells | 45 Building Materials |
 | Hive Resin Wall | A resin rampart with a walk along its top, laid in a line that follows the ground, like the game's defensive wall | Defensive Walls | 2 Building Materials |
-| Hive Tunnel Gate | Two horned pillars over a tunnel, closed by a web gate that rises into the arch; it joins a resin wall line | Defensive Walls | 10 Building Materials |
+| Hive Tunnel Gate | Two horned pillars over a tunnel, closed by a web gate that rises into the arch; it joins a resin wall line | Defensive Walls | 6 Building Materials |
 | Hive Resin Ramp | A tongue of hardened resin to climb onto a resin wall | Defensive Walls | 1 Building Material |
 | Hive Web Canopy | A weathered cloth tarp stretched over five bark poles on resin roots, a shade for a few | Mercenary Tent | 2 Fabrics |
-| Hive Light Post | A glowing core held in a resin cup on a bark pole, needing no power | Indoor Lighting | 3 Building Materials |
+| Hive Light Post | A glowing core held in a resin cup on a bark pole, needing no power | Indoor Lighting | 2 Building Materials |
 | Hive Glow Pod | A small resin pod with a glowing core, for indoors or outside, needing no power | No research needed | 1 Building Material |
 | Hive Vent Stack, Stub | Decoration: a short, blunt horn of resin | Random Furniture | 1 Building Material |
 | Hive Vent Stack, Prongs | Decoration: two leaning prongs of resin grown from one foot | Random Furniture | 1 Building Material |

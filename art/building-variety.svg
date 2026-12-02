@@ -31,7 +31,7 @@
   <rect y="800" width="1024" height="224" fill="#150d09"/>
   <rect y="800" width="1024" height="5" fill="#2a1a12"/>
 
-  <g transform="translate(30 800) scale(0.8) translate(-62 -800)">
+  <g transform="translate(18 800) scale(0.64) translate(-62 -800)">
   <g fill="#1e130e">
     <!-- Round hut on stilts under a cone roof -->
     <g>
@@ -89,7 +89,8 @@
   </g>
   </g>
 
-  <!-- Outpost citadel, the round outposts' set -->
+  <!-- Ancient Keep, the ancient set -->
+  <g transform="translate(500 800) scale(0.82) translate(-650 -800)">
   <g fill="#1e130e">
     <path d="M650,800 L650,738 Q762.0,728 874,738 L874,800 Q762.0,810 650,800 Z"/>
     <polygon points="642,802 645,724 654,724 657,802"/>
@@ -151,9 +152,34 @@
     <rect x="802" y="781.0" width="12" height="9"/>
     <rect x="818" y="779.3" width="12" height="9"/>
   </g>
+  </g>
+
+  <!-- Hive Queen's Mound and Spire silhouette, the Hive set -->
+  <g fill="#1e130e">
+    <!-- Main lobed resin mound -->
+    <path d="M698,800 C696,748 712,692 742,664 C758,648 776,632 794,632 C812,632 830,646 846,668 C872,694 888,744 892,800 Z"/>
+    <!-- Side lobe -->
+    <path d="M846,800 C848,754 862,724 884,716 C904,724 916,756 918,800 Z"/>
+    <!-- Curved resin horns rising from the crown -->
+    <path d="M744,672 C734,634 724,598 730,574 C740,596 752,626 762,658 Z"/>
+    <path d="M778,642 C776,592 784,548 798,522 C804,552 806,594 804,638 Z"/>
+    <path d="M818,652 C832,614 848,582 860,564 C856,596 844,630 832,664 Z"/>
+    <!-- Bark poles bracing the flanks -->
+    <polygon points="710,802 724,728 730,730 717,802"/>
+    <polygon points="878,802 864,730 870,728 885,802"/>
+    <polygon points="906,802 898,746 903,745 912,802"/>
+  </g>
+  <!-- Glowing Hive arched doorway and small vent eye -->
+  <g fill="#ffba5c">
+    <g filter="url(#glow)" opacity="0.8">
+      <path d="M778,800 L778,762 C778,744 810,744 810,762 L810,800 Z"/>
+    </g>
+    <path d="M783,800 L783,764 C783,750 805,750 805,764 L805,800 Z"/>
+    <ellipse cx="884" cy="762" rx="7" ry="11" opacity="0.85"/>
+  </g>
 
   <!-- The next building: drafted, not yet built -->
-  <g transform="translate(948 800) scale(0.64) translate(-922 -800)">
+  <g transform="translate(966 800) scale(0.54) translate(-922 -800)">
   <g fill="none" stroke="#e8ba5c" stroke-width="5" stroke-dasharray="12 9" stroke-linejoin="round">
     <polygon points="858,800 858,640 922,596 986,640 986,800"/>
     <line x1="884" y1="800" x2="884" y2="730"/><line x1="884" y1="730" x2="912" y2="730"/><line x1="912" y1="730" x2="912" y2="800"/>
@@ -168,14 +194,14 @@
     <g filter="url(#shadow)">
       <text x="512" y="168" font-size="148" fill="#ece4d0" stroke="#160c06" stroke-width="12">BUILDING</text>
       <text x="512" y="314" font-size="148" fill="#ece4d0" stroke="#160c06" stroke-width="12">VARIETY</text>
-      <text x="512" y="396" font-size="60" fill="#e8ba5c" stroke="#160c06" stroke-width="8">[ MeitouClient ]</text>
+      <text x="512" y="396" font-size="48" fill="#e8ba5c" stroke="#160c06" stroke-width="8">[ MeitouClient &amp; RE_Kenshi ]</text>
     </g>
     <text x="512" y="930" font-size="46" fill="#ece4d0" stroke="#0a0604" stroke-width="6">New buildings for the build menu</text>
     <text x="512" y="984" font-size="34" fill="#e8ba5c" stroke="#0a0604" stroke-width="5">more to come</text>
   </g>
 
   <!-- BETA stamp -->
-  <g transform="translate(884 462) rotate(12) scale(0.8)" font-family="Georgia, serif" font-weight="bold" text-anchor="middle">
+  <g transform="translate(884 486) rotate(12) scale(0.76)" font-family="Georgia, serif" font-weight="bold" text-anchor="middle">
     <rect x="-142" y="-54" width="284" height="108" rx="14" fill="none" stroke="#d63c28" stroke-width="9"/>
     <text x="0" y="28" font-size="76" fill="#d63c28">BETA</text>
   </g>
