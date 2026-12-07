@@ -96,15 +96,15 @@ Tin-sheet roofs, plastered walls and plank decks high on stilts above the mud, i
 
 ## Ancient
 
-Round concrete drums under domes of rusted steel, in the style of the game's ancient outposts, with cellars dug below the ground.
+Round concrete drums under domes of rusted steel, in the style of the game's ancient outposts, the larger tier of each with cellars dug below the ground.
 
-### Ancient Tower (MeitouClient only)
+### Ancient Tower I & II (the II MeitouClient only)
 
-![Ancient Tower](ancient-tower.jpg)
+![Ancient Tower I & II](ancient-tower-i-and-ii.jpg)
 
-### Ancient Keep (MeitouClient only)
+### Ancient Keep I & II (the II MeitouClient only)
 
-![Ancient Keep](ancient-keep.jpg)
+![Ancient Keep I & II](ancient-keep-i-and-ii.jpg)
 
 ## Hive
 
