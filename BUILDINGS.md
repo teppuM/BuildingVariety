@@ -38,7 +38,7 @@ Round concrete drums under domes of rusted steel, in the style of the game's anc
 | Building | What it is | Research | Cost |
 |---|---|---|---|
 | Ancient Tower I & II | A tall drum of three levels on a low plinth with a deck round it; the II adds a cellar below the ground, and in MeitouClient a built I upgrades in place to the II | Outpost Type III (the II MeitouClient only) | I: 20 Copper Alloy Plates; II: 20 Copper Alloy Plates, 10 Building Materials |
-| Ancient Keep I & II | A buttressed round hall with a two-level keep rising from its roof; the II adds two cellars below the ground, and in MeitouClient a built I upgrades in place to the II | Outpost Type IV (the II MeitouClient only) | I: 30 Copper Alloy Plates; II: 30 Copper Alloy Plates, 20 Building Materials |
+| Ancient Keep I & II | A buttressed round hall with a two-level keep rising from its roof, a doorway from the keep onto the terrace round it and ten turret mounts there; the II adds two cellars below the ground, and in MeitouClient a built I upgrades in place to the II | Outpost Type IV (the II MeitouClient only) | I: 30 Copper Alloy Plates; II: 30 Copper Alloy Plates, 20 Building Materials |
 
 ## Hive
 
