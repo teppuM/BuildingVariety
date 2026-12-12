@@ -82,17 +82,13 @@ Tin-sheet roofs, plastered walls and plank decks high on stilts above the mud, i
 
 ![Swamp Jetty Landing](swamp-jetty-landing.jpg)
 
-### Swamp Street Lamp
+### Swamp lamp and partitions
 
-![Swamp Street Lamp](swamp-street-lamp.jpg)
+![Swamp lamp and partitions](swamp-lamp-and-partitions.jpg)
 
-### Swamp Partition
+### Swamp partition junctions
 
-![Swamp Partition](swamp-partition.jpg)
-
-### Swamp Partition, Short
-
-![Swamp Partition, Short](swamp-partition-short.jpg)
+![Swamp partition junctions](swamp-partition-junctions.jpg)
 
 ## Ancient
 
@@ -158,51 +154,71 @@ Lumpy mounds of hardened resin with horns, webs and bark poles, grown from the g
 
 ![Hive Web Canopy](hive-web-canopy.jpg)
 
-### Hive Light Post
+### Hive lights and vent stacks
 
-![Hive Light Post](hive-light-post.jpg)
+![Hive lights and vent stacks](hive-lights-and-vent-stacks.jpg)
 
-### Hive Glow Pod
+### Hive storage pods and interior walls
 
-![Hive Glow Pod](hive-glow-pod.jpg)
+![Hive storage pods and interior walls](hive-storage-pods-and-interior-walls.jpg)
 
-### Hive Vent Stack, Stub
+### Hive interior wall junctions
 
-![Hive Vent Stack, Stub](hive-vent-stack-stub.jpg)
+![Hive interior wall junctions](hive-interior-wall-junctions.jpg)
 
-### Hive Vent Stack, Prongs
+## Metal
 
-![Hive Vent Stack, Prongs](hive-vent-stack-prongs.jpg)
+Salvaged iron in the style of the Black Desert City's scrap houses: upright hull blades, lapped corrugated courses and patch plates, vaulted halls under hull plates, an iron wall line, and refinery pieces to dress a scrap town.
 
-### Hive Vent Stack, Chimney
+### Metal Repair Shack
 
-![Hive Vent Stack, Chimney](hive-vent-stack-chimney.jpg)
+![Metal Repair Shack](metal-repair-shack.jpg)
 
-### Hive Vent Stack, Horn
+### Metal Bulkhead House
 
-![Hive Vent Stack, Horn](hive-vent-stack-horn.jpg)
+![Metal Bulkhead House](metal-bulkhead-house.jpg)
 
-### Hive Vent Stack, Great Stack
+### Metal Salvage Hall
 
-![Hive Vent Stack, Great Stack](hive-vent-stack-great-stack.jpg)
+![Metal Salvage Hall](metal-salvage-hall.jpg)
 
-### Hive Storage Pod, Small
+### Metal Hangar
 
-![Hive Storage Pod, Small](hive-storage-pod-small.jpg)
+![Metal Hangar](metal-hangar.jpg)
 
-### Hive Storage Pod, Medium
+### Metal Watchtower
 
-![Hive Storage Pod, Medium](hive-storage-pod-medium.jpg)
+![Metal Watchtower](metal-watchtower.jpg)
 
-### Hive Storage Pod, Large
+### Metal Canopy
 
-![Hive Storage Pod, Large](hive-storage-pod-large.jpg)
+![Metal Canopy](metal-canopy.jpg)
 
-### Hive Interior Wall
+### Metal Bulkhead Wall
 
-![Hive Interior Wall](hive-interior-wall.jpg)
+![Metal Bulkhead Wall](metal-bulkhead-wall.jpg)
 
-### Hive Interior Wall, Short
+### Metal Blast Gate
 
-![Hive Interior Wall, Short](hive-interior-wall-short.jpg)
+![Metal Blast Gate](metal-blast-gate.jpg)
+
+### Metal Bulkhead Ramp
+
+![Metal Bulkhead Ramp](metal-bulkhead-ramp.jpg)
+
+### Metal streetlight and refinery yard
+
+![Metal streetlight and refinery yard](metal-streetlight-and-refinery-yard.jpg)
+
+## Interior walls
+
+The pieces the game's own wooden and metal Interior Walls lack: a long wall, a half wall, a wall with a doorway, a doorway alone and corner, T and cross junctions, in each wall's own make and on one grid with it. The swamp partitions and Hive interior walls come in the same pieces at the same sizes, in their own sets.
+
+### Wooden interior walls
+
+![Wooden interior walls](wooden-interior-walls.jpg)
+
+### Metal interior walls
+
+![Metal interior walls](metal-interior-walls.jpg)
 

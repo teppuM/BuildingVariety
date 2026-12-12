@@ -2,11 +2,14 @@
 
 <img src="art/building-variety.png" alt="Building Variety" width="320">
 
-A building mod for [MeitouClient](https://meitou.kenshi.wiki) and original Kenshi with RE_Kenshi that adds original buildings to the build menu, every one modelled from scratch in the style of a family of Kenshi's own buildings. Nothing is reused or unlocked from the game's towns. Three sets so far:
+A building mod for [MeitouClient](https://meitou.kenshi.wiki) and original Kenshi with RE_Kenshi that adds original buildings to the build menu, every one modelled from scratch in the style of a family of Kenshi's own buildings. Nothing is reused or unlocked from the game's towns. Four sets so far:
 
 - **Swamp**: tin-sheet roofs, plastered walls, plank decks high on stilts above the mud, a barn for pack animals, walkways, a jetty, a street lamp, and partitions, in the style of the swamp towns.
 - **Ancient**: round concrete drums under domes of rusted steel, in the style of the game's ancient outposts. The Ancient Tower I and Ancient Keep I work everywhere; in MeitouClient each can be upgraded in place to its II, with cellars dug below the ground, and everything built inside stays where it is.
 - **Hive**: lumpy mounds of hardened resin with horns, webs and bark poles, grown from the game's own Hive hut: homes, halls, a lookout spire, defensive walls with a tunnel gate and ramp, a web canopy, lights, vent stacks, storage pods, and resin interior walls.
+- **Skeleton**: salvaged iron in the style of the Black Desert City's scrap houses: upright hull blades, lapped corrugated courses, and vaulted roofs of hull plate. Houses from a repair shack to a tall watchtower, a salvage hall and a hangar that pack animals walk into, an open canopy, an iron wall with its blast gate and ramp, a gas flare streetlight, and refinery pieces to dress a scrap town.
+
+Every family of interior wall, the game's own wooden and metal walls and the swamp partitions and Hive interior walls, also comes as a long wall, a half wall, a wall with a doorway, a doorway alone, and corner, T and cross junctions, all on one grid, so you can divide and wall off rooms inside any building.
 
 > **This is a beta.** More buildings will be added over time, and existing ones will be fixed and touched up as problems turn up. Updates never renumber a building, so whatever you have built stays standing when the mod updates. Bug reports are very much wanted: post them as an [issue here on GitHub](https://github.com/teppuM/BuildingVariety/issues) or on the [MeitouClient Discord](https://discord.gg/DVAHH2n9DR), with a screenshot of what looks wrong and where you were standing.
 
@@ -14,7 +17,7 @@ Supports MeitouClient and original Kenshi 1.0.65 with RE_Kenshi. On original Ken
 
 ## The buildings
 
-Each one is unlocked by the game's own research and costs about what the game's own buildings of its size cost. The [object list](BUILDINGS.md) gives every building set by set with its research and cost, and the [gallery](art/gallery/gallery.md) has a picture of each.
+Each one is unlocked by the game's own research and costs about what the game's own buildings of its size cost. The [object list](BUILDINGS.md) gives every building set by set with its research and cost, and the [gallery](art/gallery/gallery.md) has a picture of each, with the small pieces (lights, decorations, storage and interior walls) gathered on sheets.
 
 Walkway pieces don't snap together: set them end to end by eye. They can overlap a little and still be placed, and set flush you can walk straight across.
 

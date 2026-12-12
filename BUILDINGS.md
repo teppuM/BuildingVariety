@@ -30,6 +30,12 @@ Tin-sheet roofs, plastered walls and plank decks high on stilts above the mud, i
 | Swamp Street Lamp | A lantern hung from the arm of a rough wooden pole, burning oil, so it needs no power | Indoor Lighting | 2 Building Materials, 1 Iron Plate |
 | Swamp Partition | A free-standing screen of salvaged sheets to divide a room, twice the length of the game's Interior Wall | Random Furniture | 2 Building Materials |
 | Swamp Partition, Short | The partition at the Interior Wall's own size | Random Furniture | 1 Building Material |
+| Swamp Partition, Half | The partition at half the Interior Wall's length | Random Furniture | 1 Building Material |
+| Swamp Partition with Doorway | The short partition with a doorway between two log posts | Random Furniture | 1 Building Material |
+| Swamp Partition Doorway | A doorway alone, two log posts under a top rail, to set between partitions | Random Furniture | 1 Building Material |
+| Swamp Partition Corner | A pointed log post with two half partitions meeting at a right angle | Random Furniture | 1 Building Material |
+| Swamp Partition T-Junction | A pointed log post where three half partitions meet | Random Furniture | 2 Building Materials |
+| Swamp Partition Cross-Junction | A pointed log post where four half partitions meet | Random Furniture | 2 Building Materials |
 
 ## Ancient
 
@@ -70,4 +76,51 @@ Lumpy mounds of hardened resin with horns, webs and bark poles, grown from the g
 | Hive Storage Pod, Large | The storage pod holding as much as the game's storage chest | Item Storage | 1 Building Material |
 | Hive Interior Wall | A tall free-standing resin screen to divide a room, twice the length of the game's Interior Wall | Random Furniture | 2 Building Materials |
 | Hive Interior Wall, Short | The resin screen at the Interior Wall's own size | Random Furniture | 1 Building Material |
+| Hive Interior Wall, Half | The resin screen at half the Interior Wall's length | Random Furniture | 1 Building Material |
+| Hive Interior Wall with Doorway | The short resin screen with a doorway between two round pillars | Random Furniture | 1 Building Material |
+| Hive Interior Doorway | A doorway alone, two round resin pillars under a rounded lintel, to set between screens | Random Furniture | 1 Building Material |
+| Hive Interior Wall Corner | A swollen resin node with two half screens meeting at a right angle | Random Furniture | 1 Building Material |
+| Hive Interior Wall T-Junction | A swollen resin node where three half screens meet | Random Furniture | 2 Building Materials |
+| Hive Interior Wall Cross-Junction | A swollen resin node where four half screens meet | Random Furniture | 2 Building Materials |
+
+## Metal
+
+Salvaged iron in the style of the Black Desert City's scrap houses: upright hull blades, lapped corrugated courses and patch plates, vaulted halls under hull plates, an iron wall line, and refinery pieces to dress a scrap town.
+
+| Building | What it is | Research | Cost |
+|---|---|---|---|
+| Metal Repair Shack | A small salvaged-iron shelter under a lean-to roof, one clear room sized for a repair bed and supplies | Small House | 10 Building Materials, 4 Iron Plates |
+| Metal Bulkhead House | A two-level salvaged-iron house with an inside stair and a walkable roof deck behind a ragged parapet for turrets | Medium Building Shells | 22 Building Materials, 10 Iron Plates |
+| Metal Salvage Hall | A barrel-vaulted iron workshop under lapped hull plates, with a wide bay that pack animals walk through and a side door | Medium Building Shells | 20 Building Materials, 8 Iron Plates |
+| Metal Hangar | A large iron hangar roofed in tiers of hull plate, with twin open bays that pack animals walk through and a planked loft across the back | Large Building Shells | 32 Building Materials, 14 Iron Plates |
+| Metal Watchtower | A tall octagonal iron tower of three rooms on steel stairs, with a roof deck behind a ragged parapet for turrets and lights | Large Building Shells | 30 Building Materials, 15 Iron Plates |
+| Metal Canopy | An open-sided shade of corrugated sheets on steel posts, with room underneath for crafting benches or generators | Small House | 6 Building Materials, 2 Iron Plates |
+| Metal Bulkhead Wall | A wall of upright hull plates on a steel frame with a grated walk along its top, laid in a line that follows the ground, like the game's defensive wall | Defensive Walls | 2 Iron Plates |
+| Metal Blast Gate | A riveted iron blast door rising into a winch headframe between two clad pylons; it joins a metal bulkhead wall line | Defensive Walls | 4 Building Materials, 6 Iron Plates |
+| Metal Bulkhead Ramp | A steel stair with grated treads onto a metal bulkhead wall | Defensive Walls | 1 Iron Plate |
+| Metal Flare Streetlight | A gas flare burning in a cage of bent bars on a rusted pipe, in three looks; it burns gas, so it needs no power | Indoor Lighting | 2 Iron Plates |
+| Metal Tank Silo | Decoration: a storage silo patched together from salvaged plate under a patched cone roof | Random Furniture | 3 Iron Plates |
+| Metal Pipe Manifold | Decoration: a pipe rack on I-beam bents, its pipes rising out of a ribbed header drum and turning down into the ground | Random Furniture | 2 Iron Plates |
+| Metal Vent Stack | Decoration: a tall exhaust stack of mismatched pipe on a blower housing, held by three guy cables | Random Furniture | 2 Iron Plates |
+
+## Interior walls
+
+The pieces the game's own wooden and metal Interior Walls lack: a long wall, a half wall, a wall with a doorway, a doorway alone and corner, T and cross junctions, in each wall's own make and on one grid with it. The swamp partitions and Hive interior walls come in the same pieces at the same sizes, in their own sets.
+
+| Building | What it is | Research | Cost |
+|---|---|---|---|
+| Interior Wall, Long | The game's wooden Interior Wall at twice its length | Random Furniture | 2 Building Materials |
+| Interior Half-Wall | The game's wooden Interior Wall at half its length | Random Furniture | 1 Building Material |
+| Interior Wall with Doorway | The game's wooden Interior Wall with a doorway through it | Random Furniture | 1 Building Material |
+| Interior Doorway | A wooden doorway alone, to set between walls | Random Furniture | 1 Building Material |
+| Interior Wall Corner | A strapped timber post with two wooden half walls meeting at a right angle | Random Furniture | 1 Building Material |
+| Interior Wall T-Junction | A strapped timber post where three wooden half walls meet | Random Furniture | 2 Building Materials |
+| Interior Wall Cross-Junction | A strapped timber post where four wooden half walls meet | Random Furniture | 2 Building Materials |
+| Interior Wall: Metal, Long | The game's Interior Wall: Metal at twice its length | Random Furniture | 2 Iron Plates |
+| Interior Half-Wall: Metal | The game's Interior Wall: Metal at half its length | Random Furniture | 1 Iron Plate |
+| Interior Wall with Doorway: Metal | The game's Interior Wall: Metal with a doorway through it | Random Furniture | 1 Iron Plate |
+| Interior Doorway: Metal | A steel-framed doorway alone, to set between metal walls | Random Furniture | 1 Iron Plate |
+| Interior Wall Corner: Metal | A steel post with two stamped metal half walls meeting at a right angle | Random Furniture | 1 Iron Plate |
+| Interior Wall T-Junction: Metal | A steel post where three stamped metal half walls meet | Random Furniture | 2 Iron Plates |
+| Interior Wall Cross-Junction: Metal | A steel post where four stamped metal half walls meet | Random Furniture | 2 Iron Plates |
 
