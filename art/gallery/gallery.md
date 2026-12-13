@@ -8,87 +8,87 @@ Tin-sheet roofs, plastered walls and plank decks high on stilts above the mud, i
 
 ### Swamp Round Hut
 
-![Swamp Round Hut](swamp-round-hut.jpg)
+![Swamp Round Hut](swamp-building-round-hut.jpg)
 
 ### Swamp Storehouse
 
-![Swamp Storehouse](swamp-storehouse.jpg)
+![Swamp Storehouse](swamp-building-storehouse.jpg)
 
 ### Swamp Duplex
 
-![Swamp Duplex](swamp-duplex.jpg)
+![Swamp Duplex](swamp-building-duplex.jpg)
 
 ### Swamp Bunkhouse
 
-![Swamp Bunkhouse](swamp-bunkhouse.jpg)
+![Swamp Bunkhouse](swamp-building-bunkhouse.jpg)
 
 ### Swamp Bar
 
-![Swamp Bar](swamp-bar.jpg)
+![Swamp Bar](swamp-building-bar.jpg)
 
 ### Swamp Mansion
 
-![Swamp Mansion](swamp-mansion.jpg)
+![Swamp Mansion](swamp-building-mansion.jpg)
 
 ### Swamp Inn
 
-![Swamp Inn](swamp-inn.jpg)
+![Swamp Inn](swamp-building-inn.jpg)
 
 ### Swamp Barn
 
-![Swamp Barn](swamp-barn.jpg)
+![Swamp Barn](swamp-building-barn.jpg)
 
 ### Swamp Watch Post
 
-![Swamp Watch Post](swamp-watch-post.jpg)
+![Swamp Watch Post](swamp-defence-watch-post.jpg)
 
 ### Swamp Platform, Round Timber
 
-![Swamp Platform, Round Timber](swamp-platform-round-timber.jpg)
+![Swamp Platform, Round Timber](swamp-walkway-platform-round-timber.jpg)
 
 ### Swamp Walkway Stair
 
-![Swamp Walkway Stair](swamp-walkway-stair.jpg)
+![Swamp Walkway Stair](swamp-walkway-walkway-stair.jpg)
 
 ### Swamp Walkway Junction, Straight
 
-![Swamp Walkway Junction, Straight](swamp-walkway-junction-straight.jpg)
+![Swamp Walkway Junction, Straight](swamp-walkway-walkway-junction-straight.jpg)
 
 ### Swamp Walkway Junction, Corner
 
-![Swamp Walkway Junction, Corner](swamp-walkway-junction-corner.jpg)
+![Swamp Walkway Junction, Corner](swamp-walkway-walkway-junction-corner.jpg)
 
 ### Swamp Walkway Junction, T
 
-![Swamp Walkway Junction, T](swamp-walkway-junction-t.jpg)
+![Swamp Walkway Junction, T](swamp-walkway-walkway-junction-t.jpg)
 
 ### Swamp Walkway Junction, Cross
 
-![Swamp Walkway Junction, Cross](swamp-walkway-junction-cross.jpg)
+![Swamp Walkway Junction, Cross](swamp-walkway-walkway-junction-cross.jpg)
 
 ### Swamp Covered Walkway
 
-![Swamp Covered Walkway](swamp-covered-walkway.jpg)
+![Swamp Covered Walkway](swamp-walkway-covered-walkway.jpg)
 
 ### Swamp Covered Walkway, Long
 
-![Swamp Covered Walkway, Long](swamp-covered-walkway-long.jpg)
+![Swamp Covered Walkway, Long](swamp-walkway-covered-walkway-long.jpg)
 
 ### Swamp Jetty
 
-![Swamp Jetty](swamp-jetty.jpg)
+![Swamp Jetty](swamp-walkway-jetty.jpg)
 
 ### Swamp Jetty Landing
 
-![Swamp Jetty Landing](swamp-jetty-landing.jpg)
+![Swamp Jetty Landing](swamp-walkway-jetty-landing.jpg)
 
 ### Swamp lamp and partitions
 
-![Swamp lamp and partitions](swamp-lamp-and-partitions.jpg)
+![Swamp lamp and partitions](swamp-pieces-lamp-and-partitions.jpg)
 
 ### Swamp partition junctions
 
-![Swamp partition junctions](swamp-partition-junctions.jpg)
+![Swamp partition junctions](swamp-pieces-partition-junctions.jpg)
 
 ## Ancient
 
@@ -96,11 +96,11 @@ Round concrete drums under domes of rusted steel, in the style of the game's anc
 
 ### Ancient Tower I & II (the II MeitouClient only)
 
-![Ancient Tower I & II](ancient-tower-i-and-ii.jpg)
+![Ancient Tower I & II](ancient-defence-tower-i-and-ii.jpg)
 
 ### Ancient Keep I & II (the II MeitouClient only)
 
-![Ancient Keep I & II](ancient-keep-i-and-ii.jpg)
+![Ancient Keep I & II](ancient-defence-keep-i-and-ii.jpg)
 
 ## Hive
 
@@ -108,63 +108,63 @@ Lumpy mounds of hardened resin with horns, webs and bark poles, grown from the g
 
 ### Hive Drone Cell
 
-![Hive Drone Cell](hive-drone-cell.jpg)
+![Hive Drone Cell](hive-building-drone-cell.jpg)
 
 ### Hive Twin Mound
 
-![Hive Twin Mound](hive-twin-mound.jpg)
+![Hive Twin Mound](hive-building-twin-mound.jpg)
 
 ### Hive Storage Pods
 
-![Hive Storage Pods](hive-storage-pods.jpg)
+![Hive Storage Pods](hive-building-storage-pods.jpg)
 
 ### Hive Workshop Mound
 
-![Hive Workshop Mound](hive-workshop-mound.jpg)
+![Hive Workshop Mound](hive-building-workshop-mound.jpg)
 
 ### Hive Prince's Mound
 
-![Hive Prince's Mound](hive-prince's-mound.jpg)
+![Hive Prince's Mound](hive-building-princes-mound.jpg)
 
 ### Hive Communal Hall
 
-![Hive Communal Hall](hive-communal-hall.jpg)
+![Hive Communal Hall](hive-building-communal-hall.jpg)
 
 ### Hive Queen's Mound
 
-![Hive Queen's Mound](hive-queen's-mound.jpg)
+![Hive Queen's Mound](hive-building-queens-mound.jpg)
 
 ### Hive Spire Lookout
 
-![Hive Spire Lookout](hive-spire-lookout.jpg)
+![Hive Spire Lookout](hive-defence-spire-lookout.jpg)
 
 ### Hive Resin Wall
 
-![Hive Resin Wall](hive-resin-wall.jpg)
+![Hive Resin Wall](hive-wall-resin-wall.jpg)
 
 ### Hive Tunnel Gate
 
-![Hive Tunnel Gate](hive-tunnel-gate.jpg)
+![Hive Tunnel Gate](hive-wall-tunnel-gate.jpg)
 
 ### Hive Resin Ramp
 
-![Hive Resin Ramp](hive-resin-ramp.jpg)
+![Hive Resin Ramp](hive-wall-resin-ramp.jpg)
 
 ### Hive Web Canopy
 
-![Hive Web Canopy](hive-web-canopy.jpg)
+![Hive Web Canopy](hive-shelter-web-canopy.jpg)
 
 ### Hive lights and vent stacks
 
-![Hive lights and vent stacks](hive-lights-and-vent-stacks.jpg)
+![Hive lights and vent stacks](hive-pieces-lights-and-vent-stacks.jpg)
 
 ### Hive storage pods and interior walls
 
-![Hive storage pods and interior walls](hive-storage-pods-and-interior-walls.jpg)
+![Hive storage pods and interior walls](hive-pieces-storage-pods-and-interior-walls.jpg)
 
 ### Hive interior wall junctions
 
-![Hive interior wall junctions](hive-interior-wall-junctions.jpg)
+![Hive interior wall junctions](hive-pieces-interior-wall-junctions.jpg)
 
 ## Metal
 
@@ -172,43 +172,43 @@ Salvaged iron in the style of the Black Desert City's scrap houses: upright hull
 
 ### Metal Repair Shack
 
-![Metal Repair Shack](metal-repair-shack.jpg)
+![Metal Repair Shack](metal-building-repair-shack.jpg)
 
 ### Metal Bulkhead House
 
-![Metal Bulkhead House](metal-bulkhead-house.jpg)
+![Metal Bulkhead House](metal-building-bulkhead-house.jpg)
 
 ### Metal Salvage Hall
 
-![Metal Salvage Hall](metal-salvage-hall.jpg)
+![Metal Salvage Hall](metal-building-salvage-hall.jpg)
 
 ### Metal Hangar
 
-![Metal Hangar](metal-hangar.jpg)
+![Metal Hangar](metal-building-hangar.jpg)
 
 ### Metal Watchtower
 
-![Metal Watchtower](metal-watchtower.jpg)
+![Metal Watchtower](metal-defence-watchtower.jpg)
 
 ### Metal Canopy
 
-![Metal Canopy](metal-canopy.jpg)
+![Metal Canopy](metal-shelter-canopy.jpg)
 
 ### Metal Bulkhead Wall
 
-![Metal Bulkhead Wall](metal-bulkhead-wall.jpg)
+![Metal Bulkhead Wall](metal-wall-bulkhead-wall.jpg)
 
 ### Metal Blast Gate
 
-![Metal Blast Gate](metal-blast-gate.jpg)
+![Metal Blast Gate](metal-wall-blast-gate.jpg)
 
 ### Metal Bulkhead Ramp
 
-![Metal Bulkhead Ramp](metal-bulkhead-ramp.jpg)
+![Metal Bulkhead Ramp](metal-wall-bulkhead-ramp.jpg)
 
 ### Metal streetlight and refinery yard
 
-![Metal streetlight and refinery yard](metal-streetlight-and-refinery-yard.jpg)
+![Metal streetlight and refinery yard](metal-pieces-streetlight-and-refinery-yard.jpg)
 
 ## Desert
 
@@ -216,23 +216,23 @@ Thick plastered walls on dark stone plinths and timber stairs, in the style of t
 
 ### Desert Proving Dais
 
-![Desert Proving Dais](desert-proving-dais.jpg)
+![Desert Proving Dais](desert-yard-proving-dais.jpg)
 
 ### Desert Wedge Blockhouse
 
-![Desert Wedge Blockhouse](desert-wedge-blockhouse.jpg)
+![Desert Wedge Blockhouse](desert-defence-wedge-blockhouse.jpg)
 
 ### Desert Flank Redoubt
 
-![Desert Flank Redoubt](desert-flank-redoubt.jpg)
+![Desert Flank Redoubt](desert-defence-flank-redoubt.jpg)
 
 ### Desert Proving Court
 
-![Desert Proving Court](desert-proving-court.jpg)
+![Desert Proving Court](desert-yard-proving-court.jpg)
 
 ### Desert Barn
 
-![Desert Barn](desert-barn.jpg)
+![Desert Barn](desert-building-barn.jpg)
 
 ## Interior walls
 
@@ -240,9 +240,9 @@ The pieces the game's own wooden and metal Interior Walls lack: a long wall, a h
 
 ### Wooden interior walls
 
-![Wooden interior walls](wooden-interior-walls.jpg)
+![Wooden interior walls](interior-pieces-wooden-interior-walls.jpg)
 
 ### Metal interior walls
 
-![Metal interior walls](metal-interior-walls.jpg)
+![Metal interior walls](interior-pieces-metal-interior-walls.jpg)
 
