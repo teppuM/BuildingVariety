@@ -6,6 +6,30 @@ Every building in the mod, set by set, each in the game's own textures. Pieces m
 
 Tin-sheet roofs, plastered walls and plank decks high on stilts above the mud, in the style of the swamp towns.
 
+### Swamp Bar
+
+![Swamp Bar](swamp-building-bar.jpg)
+
+### Swamp Barn
+
+![Swamp Barn](swamp-building-barn.jpg)
+
+### Swamp Bunkhouse
+
+![Swamp Bunkhouse](swamp-building-bunkhouse.jpg)
+
+### Swamp Duplex
+
+![Swamp Duplex](swamp-building-duplex.jpg)
+
+### Swamp Inn
+
+![Swamp Inn](swamp-building-inn.jpg)
+
+### Swamp Mansion
+
+![Swamp Mansion](swamp-building-mansion.jpg)
+
 ### Swamp Round Hut
 
 ![Swamp Round Hut](swamp-building-round-hut.jpg)
@@ -14,57 +38,17 @@ Tin-sheet roofs, plastered walls and plank decks high on stilts above the mud, i
 
 ![Swamp Storehouse](swamp-building-storehouse.jpg)
 
-### Swamp Duplex
-
-![Swamp Duplex](swamp-building-duplex.jpg)
-
-### Swamp Bunkhouse
-
-![Swamp Bunkhouse](swamp-building-bunkhouse.jpg)
-
-### Swamp Bar
-
-![Swamp Bar](swamp-building-bar.jpg)
-
-### Swamp Mansion
-
-![Swamp Mansion](swamp-building-mansion.jpg)
-
-### Swamp Inn
-
-![Swamp Inn](swamp-building-inn.jpg)
-
-### Swamp Barn
-
-![Swamp Barn](swamp-building-barn.jpg)
-
 ### Swamp Watch Post
 
 ![Swamp Watch Post](swamp-defence-watch-post.jpg)
 
-### Swamp Platform, Round Timber
+### Swamp lamp and partitions
 
-![Swamp Platform, Round Timber](swamp-walkway-platform-round-timber.jpg)
+![Swamp lamp and partitions](swamp-pieces-lamp-and-partitions.jpg)
 
-### Swamp Walkway Stair
+### Swamp partition junctions
 
-![Swamp Walkway Stair](swamp-walkway-walkway-stair.jpg)
-
-### Swamp Walkway Junction, Straight
-
-![Swamp Walkway Junction, Straight](swamp-walkway-walkway-junction-straight.jpg)
-
-### Swamp Walkway Junction, Corner
-
-![Swamp Walkway Junction, Corner](swamp-walkway-walkway-junction-corner.jpg)
-
-### Swamp Walkway Junction, T
-
-![Swamp Walkway Junction, T](swamp-walkway-walkway-junction-t.jpg)
-
-### Swamp Walkway Junction, Cross
-
-![Swamp Walkway Junction, Cross](swamp-walkway-walkway-junction-cross.jpg)
+![Swamp partition junctions](swamp-pieces-partition-junctions.jpg)
 
 ### Swamp Covered Walkway
 
@@ -82,77 +66,81 @@ Tin-sheet roofs, plastered walls and plank decks high on stilts above the mud, i
 
 ![Swamp Jetty Landing](swamp-walkway-jetty-landing.jpg)
 
-### Swamp lamp and partitions
+### Swamp Platform, Round Timber
 
-![Swamp lamp and partitions](swamp-pieces-lamp-and-partitions.jpg)
+![Swamp Platform, Round Timber](swamp-walkway-platform-round-timber.jpg)
 
-### Swamp partition junctions
+### Swamp Walkway Junction, Corner
 
-![Swamp partition junctions](swamp-pieces-partition-junctions.jpg)
+![Swamp Walkway Junction, Corner](swamp-walkway-walkway-junction-corner.jpg)
+
+### Swamp Walkway Junction, Cross
+
+![Swamp Walkway Junction, Cross](swamp-walkway-walkway-junction-cross.jpg)
+
+### Swamp Walkway Junction, Straight
+
+![Swamp Walkway Junction, Straight](swamp-walkway-walkway-junction-straight.jpg)
+
+### Swamp Walkway Junction, T
+
+![Swamp Walkway Junction, T](swamp-walkway-walkway-junction-t.jpg)
+
+### Swamp Walkway Stair
+
+![Swamp Walkway Stair](swamp-walkway-walkway-stair.jpg)
 
 ## Ancient
 
 Round concrete drums under domes of rusted steel, in the style of the game's ancient outposts, the larger tier of each with cellars dug below the ground.
 
-### Ancient Tower I & II (the II MeitouClient only)
-
-![Ancient Tower I & II](ancient-defence-tower-i-and-ii.jpg)
-
 ### Ancient Keep I & II (the II MeitouClient only)
 
 ![Ancient Keep I & II](ancient-defence-keep-i-and-ii.jpg)
+
+### Ancient Tower I & II (the II MeitouClient only)
+
+![Ancient Tower I & II](ancient-defence-tower-i-and-ii.jpg)
 
 ## Hive
 
 Lumpy mounds of hardened resin with horns, webs and bark poles, grown from the game's own Hive hut: homes, halls, a lookout, walls and the things a Hive settlement keeps.
 
+### Hive Communal Hall
+
+![Hive Communal Hall](hive-building-communal-hall.jpg)
+
 ### Hive Drone Cell
 
 ![Hive Drone Cell](hive-building-drone-cell.jpg)
-
-### Hive Twin Mound
-
-![Hive Twin Mound](hive-building-twin-mound.jpg)
-
-### Hive Storage Pods
-
-![Hive Storage Pods](hive-building-storage-pods.jpg)
-
-### Hive Workshop Mound
-
-![Hive Workshop Mound](hive-building-workshop-mound.jpg)
 
 ### Hive Prince's Mound
 
 ![Hive Prince's Mound](hive-building-princes-mound.jpg)
 
-### Hive Communal Hall
-
-![Hive Communal Hall](hive-building-communal-hall.jpg)
-
 ### Hive Queen's Mound
 
 ![Hive Queen's Mound](hive-building-queens-mound.jpg)
+
+### Hive Storage Pods
+
+![Hive Storage Pods](hive-building-storage-pods.jpg)
+
+### Hive Twin Mound
+
+![Hive Twin Mound](hive-building-twin-mound.jpg)
+
+### Hive Workshop Mound
+
+![Hive Workshop Mound](hive-building-workshop-mound.jpg)
 
 ### Hive Spire Lookout
 
 ![Hive Spire Lookout](hive-defence-spire-lookout.jpg)
 
-### Hive Resin Wall
+### Hive interior wall junctions
 
-![Hive Resin Wall](hive-wall-resin-wall.jpg)
-
-### Hive Tunnel Gate
-
-![Hive Tunnel Gate](hive-wall-tunnel-gate.jpg)
-
-### Hive Resin Ramp
-
-![Hive Resin Ramp](hive-wall-resin-ramp.jpg)
-
-### Hive Web Canopy
-
-![Hive Web Canopy](hive-shelter-web-canopy.jpg)
+![Hive interior wall junctions](hive-pieces-interior-wall-junctions.jpg)
 
 ### Hive lights and vent stacks
 
@@ -162,41 +150,53 @@ Lumpy mounds of hardened resin with horns, webs and bark poles, grown from the g
 
 ![Hive storage pods and interior walls](hive-pieces-storage-pods-and-interior-walls.jpg)
 
-### Hive interior wall junctions
+### Hive Web Canopy
 
-![Hive interior wall junctions](hive-pieces-interior-wall-junctions.jpg)
+![Hive Web Canopy](hive-shelter-web-canopy.jpg)
+
+### Hive Resin Ramp
+
+![Hive Resin Ramp](hive-wall-resin-ramp.jpg)
+
+### Hive Resin Wall
+
+![Hive Resin Wall](hive-wall-resin-wall.jpg)
+
+### Hive Tunnel Gate
+
+![Hive Tunnel Gate](hive-wall-tunnel-gate.jpg)
 
 ## Metal
 
 Salvaged iron in the style of the Black Desert City's scrap houses: upright hull blades, lapped corrugated courses and patch plates, vaulted halls under hull plates, an iron wall line, and refinery pieces to dress a scrap town.
 
-### Metal Repair Shack
-
-![Metal Repair Shack](metal-building-repair-shack.jpg)
-
 ### Metal Bulkhead House
 
 ![Metal Bulkhead House](metal-building-bulkhead-house.jpg)
-
-### Metal Salvage Hall
-
-![Metal Salvage Hall](metal-building-salvage-hall.jpg)
 
 ### Metal Hangar
 
 ![Metal Hangar](metal-building-hangar.jpg)
 
+### Metal Repair Shack
+
+![Metal Repair Shack](metal-building-repair-shack.jpg)
+
+### Metal Salvage Hall
+
+![Metal Salvage Hall](metal-building-salvage-hall.jpg)
+
 ### Metal Watchtower
 
 ![Metal Watchtower](metal-defence-watchtower.jpg)
 
+### Metal streetlight and refinery yard
+
+![Metal streetlight and refinery yard](metal-pieces-streetlight-and-refinery-yard.jpg)
+
 ### Metal Canopy
 
 ![Metal Canopy](metal-shelter-canopy.jpg)
-
-### Metal Bulkhead Wall
-
-![Metal Bulkhead Wall](metal-wall-bulkhead-wall.jpg)
 
 ### Metal Blast Gate
 
@@ -206,43 +206,43 @@ Salvaged iron in the style of the Black Desert City's scrap houses: upright hull
 
 ![Metal Bulkhead Ramp](metal-wall-bulkhead-ramp.jpg)
 
-### Metal streetlight and refinery yard
+### Metal Bulkhead Wall
 
-![Metal streetlight and refinery yard](metal-pieces-streetlight-and-refinery-yard.jpg)
+![Metal Bulkhead Wall](metal-wall-bulkhead-wall.jpg)
 
 ## Desert
 
 Thick plastered walls on dark stone plinths and timber stairs, in the style of the game's Storm House and Watchtower: Shek strongpoints and fighting yards, and Holy Nation halls and barns.
 
-### Desert Proving Dais
+### Desert Barn
 
-![Desert Proving Dais](desert-yard-proving-dais.jpg)
-
-### Desert Wedge Blockhouse
-
-![Desert Wedge Blockhouse](desert-defence-wedge-blockhouse.jpg)
+![Desert Barn](desert-building-barn.jpg)
 
 ### Desert Flank Redoubt
 
 ![Desert Flank Redoubt](desert-defence-flank-redoubt.jpg)
 
+### Desert Wedge Blockhouse
+
+![Desert Wedge Blockhouse](desert-defence-wedge-blockhouse.jpg)
+
 ### Desert Proving Court
 
 ![Desert Proving Court](desert-yard-proving-court.jpg)
 
-### Desert Barn
+### Desert Proving Dais
 
-![Desert Barn](desert-building-barn.jpg)
+![Desert Proving Dais](desert-yard-proving-dais.jpg)
 
 ## Interior walls
 
 The pieces the game's own wooden and metal Interior Walls lack: a long wall, a half wall, a wall with a doorway, a doorway alone and corner, T and cross junctions, in each wall's own make and on one grid with it. The swamp partitions and Hive interior walls come in the same pieces at the same sizes, in their own sets.
 
-### Wooden interior walls
-
-![Wooden interior walls](interior-pieces-wooden-interior-walls.jpg)
-
 ### Metal interior walls
 
 ![Metal interior walls](interior-pieces-metal-interior-walls.jpg)
+
+### Wooden interior walls
+
+![Wooden interior walls](interior-pieces-wooden-interior-walls.jpg)
 
