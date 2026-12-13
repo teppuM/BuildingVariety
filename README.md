@@ -2,12 +2,13 @@
 
 <img src="art/building-variety.png" alt="Building Variety" width="320">
 
-A building mod for [MeitouClient](https://meitou.kenshi.wiki) and original Kenshi with RE_Kenshi that adds original buildings to the build menu, every one modelled from scratch in the style of a family of Kenshi's own buildings. Nothing is reused or unlocked from the game's towns. Four sets so far:
+A building mod for [MeitouClient](https://meitou.kenshi.wiki) and original Kenshi with RE_Kenshi that adds original buildings to the build menu, every one modelled from scratch in the style of a family of Kenshi's own buildings. Nothing is reused or unlocked from the game's towns. Five sets so far:
 
 - **Swamp**: tin-sheet roofs, plastered walls, plank decks high on stilts above the mud, a barn for pack animals, walkways, a jetty, a street lamp, and partitions, in the style of the swamp towns.
 - **Ancient**: round concrete drums under domes of rusted steel, in the style of the game's ancient outposts. The Ancient Tower I and Ancient Keep I work everywhere; in MeitouClient each can be upgraded in place to its II, with cellars dug below the ground, and everything built inside stays where it is.
 - **Hive**: lumpy mounds of hardened resin with horns, webs and bark poles, grown from the game's own Hive hut: homes, halls, a lookout spire, defensive walls with a tunnel gate and ramp, a web canopy, lights, vent stacks, storage pods, and resin interior walls.
 - **Metal**: salvaged iron in the style of the Black Desert City's scrap houses: upright hull blades, lapped corrugated courses, and vaulted roofs of hull plate. Houses from a repair shack to a tall watchtower, a salvage hall and a hangar that pack animals walk into, an open canopy, an iron wall with its blast gate and ramp, a gas flare streetlight, and refinery pieces to dress a scrap town.
+- **Desert**: thick plastered walls on dark stone plinths, with timber stairs and roof decks, in the style of the game's Storm House and Watchtower: a stone proving dais, a wedge blockhouse and a round flank redoubt with fighting roofs for turrets, a walled proving court with a gallery, and a barn that pack animals walk into, with more to follow.
 
 Every family of interior wall, the game's own wooden and metal walls and the swamp partitions and Hive interior walls, also comes as a long wall, a half wall, a wall with a doorway, a doorway alone, and corner, T and cross junctions, all on one grid, so you can divide and wall off rooms inside any building.
 

@@ -103,6 +103,18 @@ Salvaged iron in the style of the Black Desert City's scrap houses: upright hull
 | Metal Pipe Manifold | Decoration: a pipe rack on I-beam bents, its pipes rising out of a ribbed header drum and turning down into the ground | Random Furniture | 2 Iron Plates |
 | Metal Vent Stack | Decoration: a tall exhaust stack of mismatched pipe on a blower housing, held by three guy cables | Random Furniture | 2 Iron Plates |
 
+## Desert
+
+Thick plastered walls on dark stone plinths and timber stairs, in the style of the game's Storm House and Watchtower: Shek strongpoints and fighting yards, and Holy Nation halls and barns.
+
+| Building | What it is | Research | Cost |
+|---|---|---|---|
+| Desert Proving Dais | An open eight-sided stone stage for trials of strength, raised on a dark plinth behind a low kerb, with a timber flight up each end | Small House | 12 Building Materials |
+| Desert Wedge Blockhouse | A squat strongpoint pointed at the enemy: one room behind thick walls and firing slits, and a fighting roof behind its prow parapet with turret mounts | Small House | 16 Building Materials |
+| Desert Flank Redoubt | A squat round tower that covers a flank: two open levels behind thick walls, the upper one drawn into a prow, and a fighting roof with turret mounts | Medium Building Shells | 24 Building Materials |
+| Desert Proving Court | An eight-sided walled yard: a covered walk round an open paved yard, and a gallery over the walk to watch from | Medium Building Shells | 40 Building Materials |
+| Desert Barn | A plaster barn: one tall open room under a flat roof, with a wide open entrance and no door, so pack animals walk in | Medium Building Shells | 20 Building Materials |
+
 ## Interior walls
 
 The pieces the game's own wooden and metal Interior Walls lack: a long wall, a half wall, a wall with a doorway, a doorway alone and corner, T and cross junctions, in each wall's own make and on one grid with it. The swamp partitions and Hive interior walls come in the same pieces at the same sizes, in their own sets.

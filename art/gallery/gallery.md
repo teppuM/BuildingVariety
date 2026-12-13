@@ -210,6 +210,30 @@ Salvaged iron in the style of the Black Desert City's scrap houses: upright hull
 
 ![Metal streetlight and refinery yard](metal-streetlight-and-refinery-yard.jpg)
 
+## Desert
+
+Thick plastered walls on dark stone plinths and timber stairs, in the style of the game's Storm House and Watchtower: Shek strongpoints and fighting yards, and Holy Nation halls and barns.
+
+### Desert Proving Dais
+
+![Desert Proving Dais](desert-proving-dais.jpg)
+
+### Desert Wedge Blockhouse
+
+![Desert Wedge Blockhouse](desert-wedge-blockhouse.jpg)
+
+### Desert Flank Redoubt
+
+![Desert Flank Redoubt](desert-flank-redoubt.jpg)
+
+### Desert Proving Court
+
+![Desert Proving Court](desert-proving-court.jpg)
+
+### Desert Barn
+
+![Desert Barn](desert-barn.jpg)
+
 ## Interior walls
 
 The pieces the game's own wooden and metal Interior Walls lack: a long wall, a half wall, a wall with a doorway, a doorway alone and corner, T and cross junctions, in each wall's own make and on one grid with it. The swamp partitions and Hive interior walls come in the same pieces at the same sizes, in their own sets.
