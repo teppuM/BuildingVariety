@@ -1,6 +1,6 @@
 # Building Variety: the object list
 
-Every building in the mod, set by set: what it is, the game's own research that unlocks it, and what it costs. Buildings marked MeitouClient only use cellars or upper levels beyond what original Kenshi supports and are hidden when running under RE_Kenshi. Pictures of each are in the [gallery](art/gallery/gallery.md).
+Every building in the mod, set by set: what it is, the stock Kenshi research that unlocks it, and what it costs. Buildings marked MeitouClient only use cellars or upper levels beyond what original Kenshi supports and are hidden when running under RE_Kenshi. Pictures of each are in the [gallery](art/gallery/gallery.md).
 
 ## Swamp
 
@@ -8,14 +8,14 @@ Tin-sheet roofs, plastered walls and plank decks high on stilts above the mud, i
 
 | Building | Type | What it is | Research | Cost |
 |---|---|---|---|---|
-| Swamp Bar | Building | One big hall under a rounded sheet roof | Medium Building Shells | 24 Building Materials, 6 Iron Plates |
-| Swamp Barn | Building | A long barn of boards and scrap sheets under a gable roof, with one wide open entrance that pack animals walk through | Medium Building Shells | 16 Building Materials, 4 Iron Plates |
-| Swamp Bunkhouse | Building | A long bent bunkhouse under peaked roofs, with a porch inside the bend | Medium Building Shells | 30 Building Materials, 8 Iron Plates |
-| Swamp Duplex | Building | Two homes stacked on one platform, the upper one reached by its own stair outside | Medium Building Shells | 35 Building Materials, 10 Iron Plates |
-| Swamp Inn | Building | The bar grown a level, a taproom below and an open floor for beds above | Large Building Shells | 40 Building Materials, 10 Iron Plates |
-| Swamp Mansion | Building | A two-level house with an inside stair and a covered deck over the front | Large Building Shells | 32 Building Materials, 8 Iron Plates |
-| Swamp Round Hut | Building | A round plastered hut under a tall cone of sheets | Small House | 16 Building Materials, 4 Iron Plates |
-| Swamp Storehouse | Building | A lockable store room high on stilts, with a hoist over its loading door | Small House | 20 Building Materials, 6 Iron Plates |
+| Swamp Bar | Building | One big hall under a rounded sheet roof | Medium Building Shells | 12 Building Materials, 3 Iron Plates |
+| Swamp Barn | Building | A long barn of boards and scrap sheets under a gable roof, with one wide open entrance that pack animals walk through | Medium Building Shells | 9 Building Materials, 2 Iron Plates |
+| Swamp Bunkhouse | Building | A long bent bunkhouse under peaked roofs, with a porch inside the bend | Medium Building Shells | 11 Building Materials, 2 Iron Plates |
+| Swamp Duplex | Building | Two homes stacked on one platform, the upper one reached by its own stair outside | Medium Building Shells | 16 Building Materials, 3 Iron Plates |
+| Swamp Inn | Building | The bar grown a level, a taproom below and an open floor for beds above | Large Building Shells | 18 Building Materials, 4 Iron Plates |
+| Swamp Mansion | Building | A two-level house with an inside stair and a covered deck over the front | Large Building Shells | 22 Building Materials, 5 Iron Plates |
+| Swamp Round Hut | Building | A round plastered hut under a tall cone of sheets | Small House | 8 Building Materials, 2 Iron Plates |
+| Swamp Storehouse | Building | A lockable store room high on stilts, with a hoist over its loading door | Small House | 7 Building Materials, 1 Iron Plate |
 | Swamp Watch Post | Defence | A lookout deck on braced posts, with a parapet, a half roof and room for turrets | Makeshift Walls | 12 Building Materials |
 | Swamp Partition | Interior wall | A free-standing screen of salvaged sheets to divide a room, twice the length of the game's Interior Wall | Random Furniture | 2 Building Materials |
 | Swamp Partition Corner | Interior wall | A pointed log post with two half partitions meeting at a right angle | Random Furniture | 1 Building Material |
@@ -24,7 +24,7 @@ Tin-sheet roofs, plastered walls and plank decks high on stilts above the mud, i
 | Swamp Partition T-Junction | Interior wall | A pointed log post where three half partitions meet | Random Furniture | 2 Building Materials |
 | Swamp Partition with Doorway | Interior wall | The short partition with a doorway between two log posts | Random Furniture | 1 Building Material |
 | Swamp Partition, Half | Interior wall | The partition at half the Interior Wall's length | Random Furniture | 1 Building Material |
-| Swamp Partition, Short | Interior wall | The partition at the Interior Wall's own size | Random Furniture | 1 Building Material |
+| Swamp Partition, Short | Interior wall | The partition at the Interior Wall's size | Random Furniture | 1 Building Material |
 | Swamp Street Lamp | Light | A lantern hung from the arm of a rough wooden pole, burning oil, so it needs no power | Indoor Lighting | 2 Building Materials, 1 Iron Plate |
 | Swamp Covered Walkway | Walkway | A high walkway under a low roof of sheets | Small House | 5 Building Materials, 1 Iron Plate |
 | Swamp Covered Walkway, Long | Walkway | The covered walkway at twice the length | Small House | 10 Building Materials, 2 Iron Plates |
@@ -48,12 +48,12 @@ Round concrete drums under domes of rusted steel, in the style of the game's anc
 
 ## Hive
 
-Lumpy mounds of hardened resin with horns, webs and bark poles, grown from the game's own Hive hut: homes, halls, a lookout, walls and the things a Hive settlement keeps.
+Lumpy mounds of hardened resin with horns, webs and bark poles, grown from the stock Kenshi Hive hut: homes, halls, a lookout, walls and the things a Hive settlement keeps.
 
 | Building | Type | What it is | Research | Cost |
 |---|---|---|---|---|
 | Hive Communal Hall | Building | A long, curved hall of five fused resin lobes round one great room, with five tunnel doorways | Large Building Shells | 32 Building Materials |
-| Hive Drone Cell | Building | A small one-room resin dwelling for a few drones, with an open arched doorway | Small House | 10 Building Materials |
+| Hive Drone Cell | Building | A small one-room resin dwelling for a few drones, with an open arched doorway | Small House | 5 Building Materials |
 | Hive Prince's Mound | Building | A mound for a prince, crowned by a ring of short horns, with a raised dais inside facing the door | Medium Building Shells | 24 Building Materials |
 | Hive Queen's Mound | Building | The largest: a great mound for a queen, its tall horns over a throne alcove, with a wide elevated overlook loft inside | Large Building Shells | 40 Building Materials |
 | Hive Storage Pods | Building | A storehouse of five resin pods round a small chamber, each pod an alcove for storage | Small House | 16 Building Materials |
@@ -72,7 +72,7 @@ Lumpy mounds of hardened resin with horns, webs and bark poles, grown from the g
 | Hive Interior Wall T-Junction | Interior wall | A swollen resin node where three half screens meet | Random Furniture | 2 Building Materials |
 | Hive Interior Wall with Doorway | Interior wall | The short resin screen with a doorway between two round pillars | Random Furniture | 1 Building Material |
 | Hive Interior Wall, Half | Interior wall | The resin screen at half the Interior Wall's length | Random Furniture | 1 Building Material |
-| Hive Interior Wall, Short | Interior wall | The resin screen at the Interior Wall's own size | Random Furniture | 1 Building Material |
+| Hive Interior Wall, Short | Interior wall | The resin screen at the Interior Wall's size | Random Furniture | 1 Building Material |
 | Hive Glow Pod | Light | A small resin pod with a glowing core, for indoors or outside, needing no power | No research needed | 1 Building Material |
 | Hive Light Post | Light | A glowing core held in a resin cup on a bark pole, needing no power | Indoor Lighting | 2 Building Materials |
 | Hive Web Canopy | Shelter | A weathered cloth tarp stretched over five bark poles on resin roots, a shade for a few | Mercenary Tent | 2 Fabrics |
@@ -89,14 +89,14 @@ Salvaged iron in the style of the Black Desert City's scrap houses: upright hull
 
 | Building | Type | What it is | Research | Cost |
 |---|---|---|---|---|
-| Metal Bulkhead House | Building | A two-level salvaged-iron house with an inside stair and a walkable roof deck behind a ragged parapet for turrets | Medium Building Shells | 22 Building Materials, 10 Iron Plates |
+| Metal Bulkhead House | Building | A two-level salvaged-iron house with an inside stair and a walkable roof deck behind a ragged parapet for turrets | Medium Building Shells | 15 Building Materials, 4 Iron Plates |
 | Metal Hangar | Building | A large iron hangar roofed in tiers of hull plate, with twin open bays that pack animals walk through and a planked loft across the back | Large Building Shells | 32 Building Materials, 14 Iron Plates |
-| Metal Repair Shack | Building | A small salvaged-iron shelter under a lean-to roof, one clear room sized for a repair bed and supplies | Small House | 10 Building Materials, 4 Iron Plates |
-| Metal Salvage Hall | Building | A barrel-vaulted iron workshop under lapped hull plates, with a wide bay that pack animals walk through and a side door | Medium Building Shells | 20 Building Materials, 8 Iron Plates |
+| Metal Repair Shack | Building | A small salvaged-iron shelter under a lean-to roof, one clear room sized for a repair bed and supplies | Small House | 5 Building Materials, 1 Iron Plate |
+| Metal Salvage Hall | Building | A barrel-vaulted iron workshop under lapped hull plates, with a wide bay that pack animals walk through and a side door | Medium Building Shells | 14 Building Materials, 4 Iron Plates |
 | Metal Pipe Manifold | Decoration | Decoration: a pipe rack on I-beam bents, its pipes rising out of a ribbed header drum and turning down into the ground | Random Furniture | 2 Iron Plates |
 | Metal Tank Silo | Decoration | Decoration: a storage silo patched together from salvaged plate under a patched cone roof | Random Furniture | 3 Iron Plates |
 | Metal Vent Stack | Decoration | Decoration: a tall exhaust stack of mismatched pipe on a blower housing, held by three guy cables | Random Furniture | 2 Iron Plates |
-| Metal Watchtower | Defence | A tall octagonal iron tower of three rooms on steel stairs, with a roof deck behind a ragged parapet for turrets and lights | Large Building Shells | 30 Building Materials, 15 Iron Plates |
+| Metal Watchtower | Defence | A tall octagonal iron tower of three rooms on steel stairs, with a roof deck behind a ragged parapet for turrets and lights | Large Building Shells | 25 Building Materials, 6 Iron Plates |
 | Metal Flare Streetlight | Light | A gas flare burning in a cage of bent bars on a rusted pipe, in three looks; it burns gas, so it needs no power | Indoor Lighting | 2 Iron Plates |
 | Metal Canopy | Shelter | An open-sided shade of corrugated sheets on steel posts, with room underneath for crafting benches or generators | Small House | 6 Building Materials, 2 Iron Plates |
 | Metal Blast Gate | Wall | A riveted iron blast door rising into a winch headframe between two clad pylons; it joins a metal bulkhead wall line | Defensive Walls | 4 Building Materials, 6 Iron Plates |
@@ -109,15 +109,19 @@ Thick plastered walls on dark stone plinths and timber stairs, in the style of t
 
 | Building | Type | What it is | Research | Cost |
 |---|---|---|---|---|
-| Desert Barn | Building | A plaster barn: one tall open room under a flat roof, with a wide open entrance and no door, so pack animals walk in | Medium Building Shells | 20 Building Materials |
+| Desert Barn | Building | A plaster barn: one tall open room under a flat roof, with a wide open entrance and no door, so pack animals walk in | Medium Building Shells | 11 Building Materials |
+| Desert Domed Rotunda Hall | Building | One tall round room under a low dome on a walkable ring roof, entered through a one-level vestibule whose roof is a balcony | Medium Building Shells | 20 Building Materials |
+| Desert Great Hall | Building | A hall house: one tall hall between a low service wing and a two-level wing across its upper end, its roofs stepping up as walkable decks | Large Building Shells | 45 Building Materials |
+| Desert Manor | Building | A noble house grown in pieces: an entry hall, an upper hall with a walkable roof, and a round stair tower reaching every level | Large Building Shells | 45 Building Materials |
 | Desert Flank Redoubt | Defence | A squat round tower that covers a flank: two open levels behind thick walls, the upper one drawn into a prow, and a fighting roof with turret mounts | Medium Building Shells | 24 Building Materials |
+| Desert Stepped Keep | Defence | A tall donjon stepping in at each level, a low forebuilding round two sides and a stair turret on top, every roof a walkable deck | Large Building Shells | 45 Building Materials |
 | Desert Wedge Blockhouse | Defence | A squat strongpoint pointed at the enemy: one room behind thick walls and firing slits, and a fighting roof behind its prow parapet with turret mounts | Small House | 16 Building Materials |
 | Desert Proving Court | Yard | An eight-sided walled yard: a covered walk round an open paved yard, and a gallery over the walk to watch from | Medium Building Shells | 40 Building Materials |
 | Desert Proving Dais | Yard | An open eight-sided stone stage for trials of strength, raised on a dark plinth behind a low kerb, with a timber flight up each end | Small House | 12 Building Materials |
 
 ## Interior walls
 
-The pieces the game's own wooden and metal Interior Walls lack: a long wall, a half wall, a wall with a doorway, a doorway alone and corner, T and cross junctions, in each wall's own make and on one grid with it. The swamp partitions and Hive interior walls come in the same pieces at the same sizes, in their own sets.
+The pieces the stock Kenshi wooden and metal Interior Walls lack: a long wall, a half wall, a wall with a doorway, a doorway alone and corner, T and cross junctions, in each wall's make and on one grid with it. The swamp partitions and Hive interior walls come in the same pieces at the same sizes, in their own sets.
 
 | Building | Type | What it is | Research | Cost |
 |---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Building Variety: the gallery
 
-Every building in the mod, set by set, each in the game's own textures. Pieces marked MeitouClient Only use cellars or upper levels beyond what original Kenshi supports and appear in MeitouClient only. Pieces stamped WIP are still in testing and not in the build menu yet. What each costs and which research unlocks it is in the [object list](../../BUILDINGS.md).
+Every building in the mod, set by set, each in stock Kenshi textures. Pieces marked MeitouClient Only use cellars or upper levels beyond what original Kenshi supports and appear in MeitouClient only. Pieces stamped WIP are still in testing and not in the build menu yet. What each costs and which research unlocks it is in the [object list](../../BUILDINGS.md).
 
 ## Swamp
 
@@ -104,7 +104,7 @@ Round concrete drums under domes of rusted steel, in the style of the game's anc
 
 ## Hive
 
-Lumpy mounds of hardened resin with horns, webs and bark poles, grown from the game's own Hive hut: homes, halls, a lookout, walls and the things a Hive settlement keeps.
+Lumpy mounds of hardened resin with horns, webs and bark poles, grown from the stock Kenshi Hive hut: homes, halls, a lookout, walls and the things a Hive settlement keeps.
 
 ### Hive Communal Hall
 
@@ -218,9 +218,25 @@ Thick plastered walls on dark stone plinths and timber stairs, in the style of t
 
 ![Desert Barn](desert-building-barn.jpg)
 
+### Desert Domed Rotunda Hall
+
+![Desert Domed Rotunda Hall](desert-building-domed-rotunda-hall.jpg)
+
+### Desert Great Hall
+
+![Desert Great Hall](desert-building-great-hall.jpg)
+
+### Desert Manor
+
+![Desert Manor](desert-building-manor.jpg)
+
 ### Desert Flank Redoubt
 
 ![Desert Flank Redoubt](desert-defence-flank-redoubt.jpg)
+
+### Desert Stepped Keep
+
+![Desert Stepped Keep](desert-defence-stepped-keep.jpg)
 
 ### Desert Wedge Blockhouse
 
@@ -236,7 +252,7 @@ Thick plastered walls on dark stone plinths and timber stairs, in the style of t
 
 ## Interior walls
 
-The pieces the game's own wooden and metal Interior Walls lack: a long wall, a half wall, a wall with a doorway, a doorway alone and corner, T and cross junctions, in each wall's own make and on one grid with it. The swamp partitions and Hive interior walls come in the same pieces at the same sizes, in their own sets.
+The pieces the stock Kenshi wooden and metal Interior Walls lack: a long wall, a half wall, a wall with a doorway, a doorway alone and corner, T and cross junctions, in each wall's make and on one grid with it. The swamp partitions and Hive interior walls come in the same pieces at the same sizes, in their own sets.
 
 ### Metal interior walls
 
