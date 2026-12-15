@@ -214,13 +214,29 @@ Salvaged iron in the style of the Black Desert City's scrap houses: upright hull
 
 Thick plastered walls on dark stone plinths and timber stairs, in the style of the game's Storm House and Watchtower: Shek strongpoints and fighting yards, and Holy Nation halls and barns.
 
+### Desert Armory
+
+![Desert Armory](desert-building-armory.jpg)
+
 ### Desert Barn
 
 ![Desert Barn](desert-building-barn.jpg)
 
+### Desert Covered Bazaar Arcade
+
+![Desert Covered Bazaar Arcade](desert-building-covered-bazaar-arcade.jpg)
+
 ### Desert Domed Rotunda Hall
 
 ![Desert Domed Rotunda Hall](desert-building-domed-rotunda-hall.jpg)
+
+### Desert Drill Hall
+
+![Desert Drill Hall](desert-building-drill-hall.jpg)
+
+### Desert Granary Silo
+
+![Desert Granary Silo](desert-building-granary-silo.jpg)
 
 ### Desert Great Hall
 

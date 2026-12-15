@@ -109,8 +109,12 @@ Thick plastered walls on dark stone plinths and timber stairs, in the style of t
 
 | Building | Type | What it is | Research | Cost |
 |---|---|---|---|---|
+| Desert Armory | Building | A long working room for the smith and his arms, open to the street through a deep arcade, with a roof deck | Large Building Shells | 32 Building Materials |
 | Desert Barn | Building | A plaster barn: one tall open room under a flat roof, with a wide open entrance and no door, so pack animals walk in | Medium Building Shells | 11 Building Materials |
+| Desert Covered Bazaar Arcade | Building | A long market hall open along both sides through eight square bays between plaster piers, with a timber stair inside up to a walkable roof | Medium Building Shells | 24 Building Materials |
 | Desert Domed Rotunda Hall | Building | One tall round room under a low dome on a walkable ring roof, entered through a one-level vestibule whose roof is a balcony | Medium Building Shells | 20 Building Materials |
+| Desert Drill Hall | Building | A long hall for drill and sparring: one open floor under a low fighting roof, with a raised end and a high roof reached by a stair through its wall | Large Building Shells | 32 Building Materials |
+| Desert Granary Silo | Building | An eight-sided granary of two levels, its walls leaning in one line to a parapeted roof, a curved plaster stair inside and tall narrow vents to air the grain | Medium Building Shells | 11 Building Materials |
 | Desert Great Hall | Building | A hall house: one tall hall between a low service wing and a two-level wing across its upper end, its roofs stepping up as walkable decks | Large Building Shells | 45 Building Materials |
 | Desert Manor | Building | A noble house grown in pieces: an entry hall, an upper hall with a walkable roof, and a round stair tower reaching every level | Large Building Shells | 45 Building Materials |
 | Desert Flank Redoubt | Defence | A squat round tower that covers a flank: two open levels behind thick walls, the upper one drawn into a prow, and a fighting roof with turret mounts | Medium Building Shells | 24 Building Materials |

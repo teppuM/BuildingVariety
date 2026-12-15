@@ -31,6 +31,7 @@
   <rect y="800" width="1024" height="224" fill="#150d09"/>
   <rect y="800" width="1024" height="5" fill="#2a1a12"/>
 
+  <g transform="translate(24 800) scale(0.8) translate(-24 -800)">
   <!-- Swamp Duplex, the swamp set: two homes stacked on one stilted platform -->
   <g transform="translate(24 800) scale(0.56) translate(-258 -800)">
   <g fill="#1e130e">
@@ -183,8 +184,19 @@
   </g>
   </g>
 
-  <!-- The next building: drafted, not yet built -->
-  <g transform="translate(732 800) scale(0.54) translate(-922 -800)">
+  </g>
+  <!-- Desert set: Shek Flank Redoubt -->
+  <g transform="translate(597.8 800) scale(0.6)"><g fill="#1e130e"><polygon points="-66,2 66,2 64,-10 -64,-10"/><polygon points="-60,-9 60,-9 55,-72 -55,-72"/><polygon points="-57,-70 57,-70 55,-76 -55,-76"/><polygon points="-53,-75 53,-75 49,-128 -49,-128"/><polygon points="-51,-126 51,-126 51,-134 -51,-134"/><polygon points="-34,-133 -22,-133 -27,-143"/><polygon points="-6,-133 6,-133 0,-145"/><polygon points="20,-133 32,-133 27,-142"/><rect x="-63" y="-66" width="9" height="4"/><rect x="54" y="-60" width="9" height="4"/><rect x="-57" y="-118" width="9" height="4"/><rect x="49" y="-112" width="9" height="4"/></g><g fill="#ffba5c"><g filter="url(#glow)" opacity="0.8"><rect x="11" y="-107" width="15" height="15"/><rect x="-33" y="-53" width="13" height="13"/><rect x="-44" y="-40" width="20" height="30"/></g><rect x="14" y="-104" width="9" height="9"/><rect x="-30" y="-50" width="7" height="7"/><rect x="-40" y="-36" width="12" height="26"/></g></g>
+  <!-- Desert set: Holy Nation Stepped Keep -->
+  <g transform="translate(697.2 800) scale(0.6)"><g fill="#1e130e"><polygon points="-80,2 72,2 70,-10 -78,-10"/><polygon points="-78,-9 -14,-9 -17,-62 -75,-62"/><polygon points="-76,-60 -16,-60 -16,-67 -76,-67"/><polygon points="-30,-9 66,-9 62,-104 -26,-104"/><polygon points="-22,-103 58,-103 55,-168 -19,-168"/><polygon points="-14,-167 50,-167 47,-222 -11,-222"/><polygon points="-12,-221 48,-221 48,-229 -12,-229"/><polygon points="18,-228 44,-228 43,-256 19,-256"/><rect x="61" y="-96" width="9" height="4"/><rect x="-34" y="-96" width="9" height="4"/><rect x="54" y="-160" width="9" height="4"/><rect x="-27" y="-160" width="9" height="4"/><rect x="46" y="-214" width="9" height="4"/><rect x="-19" y="-214" width="9" height="4"/></g><g fill="#ffba5c"><g filter="url(#glow)" opacity="0.8"><rect x="5" y="-93" width="14" height="16"/><rect x="31" y="-93" width="14" height="16"/><rect x="11" y="-153" width="14" height="16"/><rect x="33" y="-153" width="14" height="16"/><rect x="15" y="-208" width="13" height="15"/><rect x="-68" y="-44" width="20" height="34"/></g><rect x="8" y="-90" width="8" height="10"/><rect x="34" y="-90" width="8" height="10"/><rect x="14" y="-150" width="8" height="10"/><rect x="36" y="-150" width="8" height="10"/><rect x="18" y="-205" width="7" height="9"/><rect x="-64" y="-40" width="12" height="30"/></g></g>
+  <!-- Desert set: United Cities Domed Rotunda Hall -->
+  <g transform="translate(817.6 800) scale(0.6)"><g fill="#1e130e"><polygon points="-104,2 84,2 82,-10 -102,-10"/><polygon points="-100,-9 -44,-9 -47,-66 -97,-66"/><polygon points="-98,-64 -46,-64 -46,-72 -98,-72"/><polygon points="-60,-9 78,-9 74,-100 -56,-100"/><polygon points="-56,-98 74,-98 74,-107 -56,-107"/><path d="M-26,-106 L-26,-112 Q9,-168 44,-112 L44,-106 Z"/><rect x="-105" y="-58" width="9" height="4"/><rect x="73" y="-86" width="9" height="4"/><rect x="-64" y="-86" width="9" height="4"/></g><g fill="#ffba5c"><g filter="url(#glow)" opacity="0.8"><rect x="-7" y="-73" width="13" height="20"/><rect x="27" y="-73" width="13" height="20"/><rect x="53" y="-73" width="13" height="20"/><rect x="-90" y="-42" width="21" height="33"/></g><rect x="-4" y="-70" width="7" height="14"/><rect x="30" y="-70" width="7" height="14"/><rect x="56" y="-70" width="7" height="14"/><rect x="-86" y="-38" width="13" height="29"/></g></g>
+  <!-- The next set: drafted, not yet built.
+       FOR THE CANNIBAL SET: this dashed outline is the last placeholder. When the Cannibal buildings are made, delete
+       this whole group (the dashed house and its plus sign) and draw the Cannibal silhouette in the room it holds, from
+       the end of the Desert Domed Rotunda Hall (about x 880) to the right edge (about x 1004). After that the skyline is
+       complete: no outline is left. -->
+  <g transform="translate(941.9 800) scale(0.54) translate(-922 -800)">
   <g fill="none" stroke="#e8ba5c" stroke-width="5" stroke-dasharray="12 9" stroke-linejoin="round">
     <polygon points="858,800 858,640 922,596 986,640 986,800"/>
     <line x1="884" y1="800" x2="884" y2="730"/><line x1="884" y1="730" x2="912" y2="730"/><line x1="912" y1="730" x2="912" y2="800"/>
