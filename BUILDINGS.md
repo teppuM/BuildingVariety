@@ -79,8 +79,10 @@ Lumpy mounds of hardened resin with horns, webs and bark poles, grown from the s
 | Hive Storage Pod, Large | Storage | The storage pod holding as much as the game's storage chest | Item Storage | 1 Building Material |
 | Hive Storage Pod, Medium | Storage | The storage pod at a middle size | Item Storage | 1 Building Material |
 | Hive Storage Pod, Small | Storage | A jar-like resin pod for storage, holding as much as the game's basket | Item Storage | 1 Building Material |
-| Hive Resin Ramp | Wall | A tongue of hardened resin to climb onto a resin wall | Defensive Walls | 1 Building Material |
-| Hive Resin Wall | Wall | A resin rampart with a walk along its top, laid in a line that follows the ground, like the game's defensive wall | Defensive Walls | 2 Building Materials |
+| Hive Resin Ramp I | Wall | A straight tongue of hardened resin to climb onto a Hive Resin Wall II | Defensive Walls | 1 Building Material |
+| Hive Resin Ramp II | Wall | A side-running tongue of hardened resin that hugs the inner face of a Hive Resin Wall II | Defensive Walls | 1 Building Material |
+| Hive Resin Wall I | Wall | A thin perimeter barrier of hardened Hive resin bristling with horn stubs and stakes, with no walkway on top; upgrades into Hive Resin Wall II | Makeshift Walls | 1 Building Material |
+| Hive Resin Wall II | Wall | A resin rampart with a walk along its top, laid in a line that follows the ground, like the stock Kenshi defensive wall | Defensive Walls | 2 Building Materials |
 | Hive Tunnel Gate | Wall | Two horned pillars over a tunnel, closed by a web gate that rises into the arch; it joins a resin wall line | Defensive Walls | 6 Building Materials |
 
 ## Metal
@@ -100,12 +102,14 @@ Salvaged iron in the style of the Black Desert City's scrap houses: upright hull
 | Metal Flare Streetlight | Light | A gas flare burning in a cage of bent bars on a rusted pipe, in three looks; it burns gas, so it needs no power | Indoor Lighting | 2 Iron Plates |
 | Metal Canopy | Shelter | An open-sided shade of corrugated sheets on steel posts, with room underneath for crafting benches or generators | Small House | 6 Building Materials, 2 Iron Plates |
 | Metal Blast Gate | Wall | A riveted iron blast door rising into a winch headframe between two clad pylons; it joins a metal bulkhead wall line | Defensive Walls | 4 Building Materials, 6 Iron Plates |
-| Metal Bulkhead Ramp | Wall | A steel stair with grated treads onto a metal bulkhead wall | Defensive Walls | 1 Iron Plate |
-| Metal Bulkhead Wall | Wall | A wall of upright hull plates on a steel frame with a grated walk along its top, laid in a line that follows the ground, like the game's defensive wall | Defensive Walls | 2 Iron Plates |
+| Metal Bulkhead Ramp I | Wall | A straight steel stair with grated treads onto a Metal Bulkhead Wall II | Defensive Walls | 1 Iron Plate |
+| Metal Bulkhead Ramp II | Wall | A side-running steel stair that hugs the inner face of a Metal Bulkhead Wall II instead of jutting out into the yard | Defensive Walls | 1 Iron Plate |
+| Metal Bulkhead Wall I | Wall | A thin perimeter bulkhead of salvaged hull plates braced on steel struts, with no walkway on top; upgrades into Metal Bulkhead Wall II | Makeshift Walls | 1 Iron Plate |
+| Metal Bulkhead Wall II | Wall | A wall of upright hull plates on a steel frame with a grated walk along its top, laid in a line that follows the ground, like the stock Kenshi defensive wall | Defensive Walls | 2 Iron Plates |
 
 ## Desert
 
-Thick plastered walls on dark stone plinths and timber stairs, in the style of the game's Storm House and Watchtower: Shek strongpoints and fighting yards, and Holy Nation halls and barns.
+Thick plastered walls on dark stone plinths and timber stairs, in the style of the stock Kenshi Storm House and Watchtower: strongpoints, halls, barns, and a full desert defensive wall line with ramps and a portcullis gate.
 
 | Building | Type | What it is | Research | Cost |
 |---|---|---|---|---|
@@ -120,6 +124,11 @@ Thick plastered walls on dark stone plinths and timber stairs, in the style of t
 | Desert Flank Redoubt | Defence | A squat round tower that covers a flank: two open levels behind thick walls, the upper one drawn into a prow, and a fighting roof with turret mounts | Medium Building Shells | 24 Building Materials |
 | Desert Stepped Keep | Defence | A tall donjon stepping in at each level, a low forebuilding round two sides and a stair turret on top, every roof a walkable deck | Large Building Shells | 45 Building Materials |
 | Desert Wedge Blockhouse | Defence | A squat strongpoint pointed at the enemy: one room behind thick walls and firing slits, and a fighting roof behind its prow parapet with turret mounts | Small House | 16 Building Materials |
+| Desert Storm Gate | Wall | A heavy timber-and-iron portcullis between two battered stone and desert plaster bastion piers, for a Desert Wall II line | Defensive Walls | 10 Building Materials |
+| Desert Wall I | Wall | A thin desert defensive wall of plastered masonry on a dark stone plinth, with no walkable rampart; upgrades into Desert Wall II | Makeshift Walls | 1 Building Material |
+| Desert Wall II | Wall | A heavy buttressed desert wall of dark stone and weathered plaster, topped with a timber-planked rampart and parapet for turrets | Defensive Walls | 2 Building Materials |
+| Desert Wall Ramp I | Wall | A battered desert stone and timber flight rising straight up onto a Desert Wall II rampart | Defensive Walls | 1 Building Material |
+| Desert Wall Ramp II | Wall | A side-running stone and timber stair that hugs the inner face of a Desert Wall II rampart | Defensive Walls | 1 Building Material |
 | Desert Proving Court | Yard | An eight-sided walled yard: a covered walk round an open paved yard, and a gallery over the walk to watch from | Medium Building Shells | 40 Building Materials |
 | Desert Proving Dais | Yard | An open eight-sided stone stage for trials of strength, raised on a dark plinth behind a low kerb, with a timber flight up each end | Small House | 12 Building Materials |
 

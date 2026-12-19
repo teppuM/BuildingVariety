@@ -154,13 +154,21 @@ Lumpy mounds of hardened resin with horns, webs and bark poles, grown from the s
 
 ![Hive Web Canopy](hive-shelter-web-canopy.jpg)
 
-### Hive Resin Ramp
+### Hive Resin Ramp I
 
-![Hive Resin Ramp](hive-wall-resin-ramp.jpg)
+![Hive Resin Ramp I](hive-wall-resin-ramp-i.jpg)
 
-### Hive Resin Wall
+### Hive Resin Ramp II
 
-![Hive Resin Wall](hive-wall-resin-wall.jpg)
+![Hive Resin Ramp II](hive-wall-resin-ramp-ii.jpg)
+
+### Hive Resin Wall I
+
+![Hive Resin Wall I](hive-wall-resin-wall-i.jpg)
+
+### Hive Resin Wall II
+
+![Hive Resin Wall II](hive-wall-resin-wall-ii.jpg)
 
 ### Hive Tunnel Gate
 
@@ -202,17 +210,25 @@ Salvaged iron in the style of the Black Desert City's scrap houses: upright hull
 
 ![Metal Blast Gate](metal-wall-blast-gate.jpg)
 
-### Metal Bulkhead Ramp
+### Metal Bulkhead Ramp I
 
-![Metal Bulkhead Ramp](metal-wall-bulkhead-ramp.jpg)
+![Metal Bulkhead Ramp I](metal-wall-bulkhead-ramp-i.jpg)
 
-### Metal Bulkhead Wall
+### Metal Bulkhead Ramp II
 
-![Metal Bulkhead Wall](metal-wall-bulkhead-wall.jpg)
+![Metal Bulkhead Ramp II](metal-wall-bulkhead-ramp-ii.jpg)
+
+### Metal Bulkhead Wall I
+
+![Metal Bulkhead Wall I](metal-wall-bulkhead-wall-i.jpg)
+
+### Metal Bulkhead Wall II
+
+![Metal Bulkhead Wall II](metal-wall-bulkhead-wall-ii.jpg)
 
 ## Desert
 
-Thick plastered walls on dark stone plinths and timber stairs, in the style of the game's Storm House and Watchtower: Shek strongpoints and fighting yards, and Holy Nation halls and barns.
+Thick plastered walls on dark stone plinths and timber stairs, in the style of the stock Kenshi Storm House and Watchtower: strongpoints, halls, barns, and a full desert defensive wall line with ramps and a portcullis gate.
 
 ### Desert Armory
 
@@ -257,6 +273,26 @@ Thick plastered walls on dark stone plinths and timber stairs, in the style of t
 ### Desert Wedge Blockhouse
 
 ![Desert Wedge Blockhouse](desert-defence-wedge-blockhouse.jpg)
+
+### Desert Storm Gate
+
+![Desert Storm Gate](desert-wall-storm-gate.jpg)
+
+### Desert Wall I
+
+![Desert Wall I](desert-wall-wall-i.jpg)
+
+### Desert Wall II
+
+![Desert Wall II](desert-wall-wall-ii.jpg)
+
+### Desert Wall Ramp I
+
+![Desert Wall Ramp I](desert-wall-wall-ramp-i.jpg)
+
+### Desert Wall Ramp II
+
+![Desert Wall Ramp II](desert-wall-wall-ramp-ii.jpg)
 
 ### Desert Proving Court
 
