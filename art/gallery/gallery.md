@@ -42,13 +42,13 @@ Tin-sheet roofs, plastered walls and plank decks high on stilts above the mud, i
 
 ![Swamp Watch Post](swamp-defence-watch-post.jpg)
 
-### Swamp lamp and partitions
+### Swamp interior wall junctions
 
-![Swamp lamp and partitions](swamp-pieces-lamp-and-partitions.jpg)
+![Swamp interior wall junctions](swamp-pieces-interior-wall-junctions.jpg)
 
-### Swamp partition junctions
+### Swamp lamp and interior walls
 
-![Swamp partition junctions](swamp-pieces-partition-junctions.jpg)
+![Swamp lamp and interior walls](swamp-pieces-lamp-and-interior-walls.jpg)
 
 ### Swamp Covered Walkway
 
@@ -258,6 +258,10 @@ Thick plastered walls on dark stone plinths and timber stairs, in the style of t
 
 ![Desert Great Hall](desert-building-great-hall.jpg)
 
+### Desert Hut
+
+![Desert Hut](desert-building-hut.jpg)
+
 ### Desert Manor
 
 ![Desert Manor](desert-building-manor.jpg)
@@ -304,7 +308,7 @@ Thick plastered walls on dark stone plinths and timber stairs, in the style of t
 
 ## Interior walls
 
-The pieces the stock Kenshi wooden and metal Interior Walls lack: a long wall, a half wall, a wall with a doorway, a doorway alone and corner, T and cross junctions, in each wall's make and on one grid with it. The swamp partitions and Hive interior walls come in the same pieces at the same sizes, in their own sets.
+The pieces the stock Kenshi wooden and metal Interior Walls lack: a long wall, a half wall, a wall with a doorway, a doorway alone and corner, T and cross junctions, in each wall's make and at its sizes. The Swamp and Hive interior walls come in the same pieces at the same sizes, in their own sets.
 
 ### Metal interior walls
 
